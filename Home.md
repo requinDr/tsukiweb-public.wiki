@@ -5,7 +5,8 @@ We are testing on [https://holofield.fr/tsukidev](https://holofield.fr/tsukidev)
 Don't play seriously with it, as it will be unstable.
 
 ## 0.2.0 roadmap
-- [ ] Add Eclipse
+- [x] Catch any breaking crash to display a proper error message
+- [x] Add Eclipse
 
 ## future versions
 - [ ] Keyboard navigation
