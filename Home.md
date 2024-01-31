@@ -35,6 +35,7 @@ Accessibility related features:
 
 
 ## 0.1.2 roadmap
+Released on a different repo
 - [x] Fix Endings page responsiveness on phones.
 - [x] Fix freezing after Awooo Awooo on day one (scene 46, only with text speed set to instant).
 - [x] Fix choice `2. Then, let's hear the details about Arcueid's "enemy".` displayed as `.`
@@ -43,6 +44,7 @@ Accessibility related features:
 
 
 ## 0.1.1 roadmap
+Released on a different repo
 - [x] Fix Safari crashes on most devices
 - [x] Fix audio not playing for some users (recent widespread issue was due to a server configuration, the problem might persist on certain configuration, but we are looking into that)
 - [x] Fix audio still playing when going back to the title menu and duplicating [#2](https://github.com/requinDr/tsukihime-port/issues/2#issue-1914641090)
