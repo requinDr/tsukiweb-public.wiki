@@ -1,7 +1,7 @@
 # Port of the original Tsukihime story to React
-The latest release can be played on https://holofield.fr/tsukiweb.
+The latest release can be played on https://tsukiweb.holofield.fr.
 
-We are testing on [https://holofield.fr/tsukidev](https://holofield.fr/tsukidev) the latest changes.  
+We are testing on https://tsukidev/holofield.fr the latest changes.  
 Don't play seriously with it, as it will be unstable.
 
 ## 0.2.0 roadmap
