@@ -9,6 +9,15 @@ Don't play seriously with it, as it will be unstable.
 - [x] Add Eclipse
 - [ ] Title menu BGM
 
+Need check:
+- [ ] At "6 / Bow in the Sky 1", the game locks and doesn't advance the story
+- [ ] Day 7 of Ciel route is missing some scenes
+- [ ] Can't access Ciel sensei lesson 29
+- [ ] Broken scene transition on day 5/6 of Ciel route
+- [ ] Heartbeat sound in the Chaos fight on Day 4 doesn't stop
+- [ ] In Japanese there are part where you can't progress to the next line of text or to the next page
+- [ ] Opera GX unable to install PWA
+
 ## future versions
 - [ ] Keyboard navigation
 - [ ] Gamepad navigation
