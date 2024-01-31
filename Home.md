@@ -1,18 +1,18 @@
 # Port of the original Tsukihime story to React
 The latest release can be played on https://tsukiweb.holofield.fr.
 
-We are testing on https://tsukidev/holofield.fr the latest changes.  
+We are testing on https://tsukidev.holofield.fr the latest changes.  
 Don't play seriously with it, as it will be unstable.
 
 ## 0.2.0 roadmap
 - [x] Catch any breaking crash to display a proper error message
 - [x] Add Eclipse
+- [ ] Title menu BGM
 
 ## future versions
 - [ ] Keyboard navigation
 - [ ] Gamepad navigation
 - [ ] Play a scene the player has already unlocked in the Scenes menu
-- [ ] Title menu BGM
 - [ ] A long press on mobile should engage fast forward and disable it as soon as the finger leaves the screen
 - [ ] Mark text as read and prevent skipping unread text. An option should be added to allow the fast forward of unread text
 - [ ] Support file extension for PWA
