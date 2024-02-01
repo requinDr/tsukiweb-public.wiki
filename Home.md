@@ -17,7 +17,7 @@ Need check, may have been fixed already:
 - [ ] (16/01/2024) Missing gallery CGs
 - [ ] (14/01/2024) Broken scene transition on day 5/6 of Ciel route
 - [ ] (08/01/2024) Heartbeat sound in the Chaos fight on Day 4 doesn't stop
-- [ ] (22/10/2023) Opera GX unable to install PWA  
+- [ ] (22/10/2023) Opera GX unable to install PWA
 - [ ] (21/10/2023) Stuck on the line "waa, u, uwaaa" and cannot skip, fast foward or move on with the story
 
 Could not reproduce:
