@@ -12,13 +12,13 @@ Don't play seriously with it, as it will be unstable.
 Need check, may have been fixed already:
 - [ ] (27/01/2024) At "6 / Bow in the Sky 1", the game locks and doesn't advance the story
 - [ ] (21/01/2024) Day 7 of Ciel route is missing some scenes
-- [ ] Can't access Ciel sensei lesson 29
-- [ ] Broken scene transition on day 5/6 of Ciel route
-- [ ] Heartbeat sound in the Chaos fight on Day 4 doesn't stop
+- [ ] (16/01/2024) Can't access Ciel sensei lesson 29
+- [ ] (15/10/2023) Ciel-sensei's lesson after Arcueid's True End is only accessible if you skip, but not if you read normally.
+- [ ] (14/01/2024) Broken scene transition on day 5/6 of Ciel route
+- [ ] (08/01/2024) Heartbeat sound in the Chaos fight on Day 4 doesn't stop
 - [ ] (16/01/2024) Missing gallery CGs
 - [ ] (22/10/2023) Opera GX unable to install PWA  
 - [ ] (21/10/2023) Stuck on the line "waa, u, uwaaa" and cannot skip, fast foward or move on with the story
-- [ ] (15/10/2023) Ciel-sensei's lesson after Arcueid's True End is only accessible if you skip, but not if you read normally.
 
 Could not reproduce:
 - (08/11/2023) In Japanese there are part where you can't progress to the next line of text or to the next page.  
