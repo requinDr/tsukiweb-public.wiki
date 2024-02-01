@@ -8,6 +8,7 @@ Don't play seriously with it, as it will be unstable.
 - [x] Catch any breaking crash to display a proper error message
 - [x] Add Eclipse
 - [ ] Title menu BGM
+- [ ] Add rel='noreferrer' to TsukiRe url
 
 Need check, may have been fixed already:
 - [ ] (27/01/2024) At "6 / Bow in the Sky 1", the game locks and doesn't advance the story
