@@ -19,7 +19,7 @@ Need check:
 - [ ] (21/10/2023) Stuck on the line "waa, u, uwaaa" and cannot skip, fast foward or move on with the story
 
 Could not reproduce:
-- [ ] (08/11/2023) In Japanese there are part where you can't progress to the next line of text or to the next page
+- (08/11/2023) In Japanese there are part where you can't progress to the next line of text or to the next page
   May have been fixed by [Set html lang attr from translation locale.](https://github.com/requinDr/tsukiweb-public/commit/45b049ff96dd3d65d4392c82b704f06432404ec9)
 
 ## future versions
