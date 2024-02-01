@@ -29,7 +29,7 @@ Could not reproduce:
 - [ ] Play a scene the player has already unlocked in the Scenes menu
 - [ ] A long press on mobile should engage fast forward after a few seconds and disable it as soon as the finger leaves the screen
 - [ ] Mark text as read and prevent skipping unread text. An option should be added to allow the fast forward of unread text
-- [ ] PWA prompt to load the .thweb or .thfull selected by the user outside of the PWA
+- [ ] PWA prompt to load the `.thweb` or `.thfull` selected by the user outside of the PWA
 - [ ] Savedata transfer via QR code or syncing with user files
 
 Accessibility related features:
