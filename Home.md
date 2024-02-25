@@ -14,7 +14,6 @@ Need check, may have been fixed already:
 - [ ] (27/01/2024) At "6 / Bow in the Sky 1", the game locks and doesn't advance the story
 - [ ] (21/01/2024) Day 7 of Ciel route is missing some scenes
 - [ ] (16/01/2024) Can't access Ciel sensei lesson 29
-- [ ] (15/10/2023) Ciel-sensei's lesson after Arcueid's True End is only accessible if you skip, but not if you read normally.
 - [ ] (16/01/2024) Missing gallery CGs
 
 Could not reproduce:
