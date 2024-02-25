@@ -9,7 +9,6 @@ Don't play seriously with it, as it will be unstable.
 - [x] Add Eclipse
 - [ ] Title menu BGM
 - [ ] Add rel='noreferrer' to TsukiRe url
-- [ ] (14/01/2024) Broken scene transition on day 5/6 of Ciel route (s127) : Tested, could reproduce on chrome
 
 Need check, may have been fixed already:
 - [ ] (27/01/2024) At "6 / Bow in the Sky 1", the game locks and doesn't advance the story
