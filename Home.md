@@ -9,6 +9,7 @@ Don't play seriously with it, as it will be unstable.
 - [x] Add Eclipse
 - [ ] Title menu BGM
 - [ ] Add rel='noreferrer' to TsukiRe url
+- [ ] (14/01/2024) Broken scene transition on day 5/6 of Ciel route (s127) : Tested, could reproduce on chrome
 
 Need check, may have been fixed already:
 - [ ] (27/01/2024) At "6 / Bow in the Sky 1", the game locks and doesn't advance the story
@@ -16,7 +17,6 @@ Need check, may have been fixed already:
 - [ ] (16/01/2024) Can't access Ciel sensei lesson 29
 - [ ] (15/10/2023) Ciel-sensei's lesson after Arcueid's True End is only accessible if you skip, but not if you read normally.
 - [ ] (16/01/2024) Missing gallery CGs
-- [ ] (14/01/2024) Broken scene transition on day 5/6 of Ciel route (s127)
 
 Could not reproduce:
 - (08/11/2023) In Japanese there are part where you can't progress to the next line of text or to the next page.  
