@@ -11,7 +11,6 @@ Don't play seriously with it, as it will be unstable.
 - [ ] Add rel='noreferrer' to TsukiRe url
 
 Need check, may have been fixed already:
-- [ ] (27/01/2024) At "6 / Bow in the Sky 1", the game locks and doesn't advance the story
 - [ ] (21/01/2024) Day 7 of Ciel route is missing some scenes
 - [ ] (16/01/2024) Can't access Ciel sensei lesson 29
 - [ ] (16/01/2024) Missing gallery CGs
