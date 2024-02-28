@@ -1,26 +1,18 @@
 # Port of the original Tsukihime story to React
 The latest release can be played on https://tsukiweb.holofield.fr.
 
-We are testing on https://tsukidev.holofield.fr the latest changes.  
-Don't play seriously with it, as it will be unstable.
-
-## 0.2.0 roadmap
-- [x] Catch any breaking crash to display a proper error message
-- [x] Add Eclipse
+## 0.2.1 roadmap
 - [ ] Title menu BGM
 - [ ] Add rel='noreferrer' to TsukiRe url
+- [ ] Lazy load flowchart images
 
 Need check, may have been fixed already:
 - [ ] (21/01/2024) Day 7 of Ciel route is missing some scenes
 - [ ] (16/01/2024) Can't access Ciel sensei lesson 29
 - [ ] (16/01/2024) Missing gallery CGs
 
-Could not reproduce:
-- (08/11/2023) In Japanese there are part where you can't progress to the next line of text or to the next page.  
-  May have been fixed by [Set html lang attr from translation locale.](https://github.com/requinDr/tsukiweb-public/commit/45b049ff96dd3d65d4392c82b704f06432404ec9)
-
 ## future versions
-- [ ] Keyboard navigation
+- [ ] Full keyboard navigation
 - [ ] Gamepad navigation
 - [ ] Play a scene the player has already unlocked in the Scenes menu
 - [ ] A long press on mobile should engage fast forward after a few seconds and disable it as soon as the finger leaves the screen
@@ -38,6 +30,12 @@ Might do:
 - [ ] CDN
 
 # For archive purpose
+## 0.2.0 roadmap
+- [x] Add Eclipse
+- [x] Add Scenes replay
+- [x] Catch any breaking crash to display a proper error message
+
+
 ## 0.1.3 roadmap
 - [x] Game freezes on Hisui's route on the scene after the second "Thump".
 - [x] after the line "....... It's really heavy. A terrible feeling as if my body is tied down to this chair." the screen goes black and doesn't advance.
