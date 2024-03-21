@@ -1,11 +1,32 @@
-/!\ What follow isn't up to date
+## Guidelines for adding a new translation
+- Translation should be complete
+- If still actives, the authors of the translation should grant permission for their translation to be used
+- Assets aren't provided on this repo, only json files
 
-## Rules for adding a new translation
-- Translation must be complete
-- The authors of the translation must give permission to port if still actives
+> You made a translation and wan't to make it available but don't know how? Please get in touch
 
 ## How to add a translation
-1) Create a folder in lowercase with the language name in `/public`
-2) Inside that newly created folder follow the structure of `/public` folder to create new folders such as `scenes`
-3) Create a new .json file in `public/lang` following the model of `public/lang/en-mm.json` and edit it accordingly
-4) Reference your newly created .json in `public/lang/languages.json`
+Your best option is to start by copying and pasting an existing translation.  
+Here is the general structure:  
+```
+static
+  en-mm
+    game.json
+    lang.json
+    image
+      osiete.webp
+    image_x2
+      osiete.webp
+    scenes
+      201.txt
+      202.txt
+      ...
+    
+```
+
+`en-mm`: the translation id. Sould be prefixed by two letters for the language, a - and then the author.  
+`game.json`: contains the translation for game related translation (scenes title, credits)
+`lang.json`: translation for the web UI. Can also specify the assets to overwrite (it's often just osiete.webp)  
+`image`: folder for the image used to overwrite the default (orginal size, in .webp preferably)  
+`image_x2`: two times upscaled image (existing assets have been upscaled using waifu2x)  
+`scenes`: all translated scenes. They are easily obtained by automatically splitting the full script using https://github.com/requinDr/tsukiweb-public/blob/main/script-convert/script-convert.js
