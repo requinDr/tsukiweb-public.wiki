@@ -14,9 +14,11 @@ static
     game.json
     lang.json
     image
-      osiete.webp
+      tachi
+        osiete.webp
     image_x2
-      osiete.webp
+      tachi
+        osiete.webp
     scenes
       201.txt
       202.txt
@@ -25,8 +27,23 @@ static
 ```
 
 `en-mm`: the translation id. Sould be prefixed by two letters for the language, a - and then the author.  
-`game.json`: contains the translation for game related translation (scenes title, credits)
-`lang.json`: translation for the web UI. Can also specify the assets to overwrite (it's often just osiete.webp)  
-`image`: folder for the image used to overwrite the default (orginal size, in .webp preferably)  
-`image_x2`: two times upscaled image (existing assets have been upscaled using waifu2x)  
+`game.json`: contains the translation for game related translation (scenes title, credits).
+`lang.json`: translation for the web UI. Can also specify the assets to overwrite (it's often just osiete.webp).  
+`image`: folder for the image used to overwrite the default (orginal size, in .webp preferably).  
+`image_x2`: two times upscaled image (existing assets have been upscaled using waifu2x).  
 `scenes`: all translated scenes. They are easily obtained by automatically splitting the full script using https://github.com/requinDr/tsukiweb-public/blob/main/script-convert/script-convert.js
+
+### Make the translation visible by the app
+Edit `public/static/languages.json` and add something like this:
+```
+  "it-riffour": {
+    "display-name": "Italiano",
+    "authors": "Riffour",
+    "dir": "it-riffour",
+    "fallback": "en-mm"
+  }
+```
+`display-name`: the language name, in its native language.  
+`authors`: specify the name of the amazing group or person that make the translation. Should be kept short.  
+`dir`: the name of your translation directory.  
+`fallback`: Optional, for latin translation you probably wan't to fallback to a language like english when something is missing, rather than Japanese.
