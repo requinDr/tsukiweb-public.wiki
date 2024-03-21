@@ -9,21 +9,21 @@
 Your best option is to start by copying and pasting an existing translation.  
 Here is the general structure:  
 ```
-static
-  en-mm
-    game.json
-    lang.json
-    image
-      tachi
-        osiete.webp
-    image_x2
-      tachi
-        osiete.webp
-    scenes
-      201.txt
-      202.txt
-      ...
-    
+.
+└── static/
+    └── en-mm/
+        ├── game.json
+        ├── lang.json
+        ├── image/
+        │   └── tachi/
+        │       └── osiete.webp
+        ├── image_x2/
+        │   └── tachi/
+        │       └── osiete.webp
+        └── scenes/
+            ├── 201.txt
+            ├── 202.txt
+            └── ...
 ```
 
 `en-mm`: the translation id. Sould be prefixed by two letters for the language, a - and then the author.  
