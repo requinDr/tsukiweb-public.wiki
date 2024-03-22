@@ -1,5 +1,6 @@
 ## Guidelines for adding a new translation
-- Translation should be complete
+- No UI translation without VN translation. But the reverse is possible.
+- VN translation should be complete
 - If still actives, the authors of the translation should grant permission for their translation to be used
 - Assets aren't provided on this repo, only json files
 
@@ -37,12 +38,14 @@ Here is the general structure:
 Edit `public/static/languages.json` and add something like this:
 ```
   "it-riffour": {
+    "locale": "it-IT",
     "display-name": "Italiano",
     "authors": "Riffour",
     "dir": "it-riffour",
     "fallback": "en-mm"
   }
 ```
+`locale`: the locale of the translation. [List of locales](https://help.sap.com/docs/SAP_BUSINESSOBJECTS_BUSINESS_INTELLIGENCE_PLATFORM/09382741061c40a989fae01e61d54202/46758c5e6e041014910aba7db0e91070.html)  
 `display-name`: the language name, in its native language.  
 `authors`: specify the name of the amazing group or person that make the translation. Should be kept short.  
 `dir`: the name of your translation directory.  
