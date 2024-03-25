@@ -32,7 +32,7 @@ Here is the general structure:
 `lang.json`: translation for the web UI. Can also specify the assets to overwrite (it's often just osiete.webp).  
 `image`: folder for the image used to overwrite the default (orginal size, in .webp preferably).  
 `image_x2`: two times upscaled image (existing assets have been upscaled using waifu2x).  
-`scenes`: all translated scenes. They are easily obtained by automatically splitting the full script using https://github.com/requinDr/tsukiweb-public/blob/main/script-convert/script-convert.js
+`scenes`: all translated scenes. They are easily obtained by automatically splitting the full script (make sure it's in UTF-8!) using https://github.com/requinDr/tsukiweb-public/blob/main/script-convert/script-convert.js
 
 ### Make the translation visible by the app
 Edit `public/static/languages.json` and add something like this:
