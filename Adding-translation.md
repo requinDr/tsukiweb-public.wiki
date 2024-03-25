@@ -42,6 +42,7 @@ Edit `public/static/languages.json` and add something like this:
     "display-name": "Italiano",
     "authors": "Riffour",
     "dir": "it-riffour",
+    "last-update": "2024-03-23",
     "fallback": "en-mm"
   }
 ```
@@ -49,4 +50,5 @@ Edit `public/static/languages.json` and add something like this:
 `display-name`: the language name, in its native language.  
 `authors`: specify the name of the amazing group or person that make the translation. Should be kept short.  
 `dir`: the name of your translation directory.  
+`last-update`: change it to refresh the browser cache if needed.  
 `fallback`: Optional, for latin translation you probably wan't to fallback to a language like english when something is missing, rather than Japanese.
