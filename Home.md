@@ -7,7 +7,7 @@ The latest release can be played on https://tsukiweb.holofield.fr.
 - [ ] Replay scene goes back to previous page when completed
 - Performance
   - [x] use css property transform to open the menu (animation smoothness)
-  - [ ] lazy load save list images (reduce network usage)
+  - [x] lazy load save list images (reduce network usage)
   - [ ] replace `@fancyapps/ui` with `yet-another-react-lightbox` (reduce network usage)
 
 ## 0.2.2 roadmap
