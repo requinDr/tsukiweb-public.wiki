@@ -5,7 +5,7 @@ The latest release can be played on https://tsukiweb.holofield.fr.
 - [x] Include more languages
 - [x] Actually, make languages addition easier
 - [x] Replay scene goes back to previous page when completed
-- [ ] Need fix: s57 (day 2), in Japanese leads to a black screen
+- [x] Need fix: s57 (day 2), in Japanese leads to a black screen
   - Reported on 22/03/2024 on Google Form
   - Issue is caused by an instruction omission in the Japanese script
 
