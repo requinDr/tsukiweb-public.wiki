@@ -4,7 +4,9 @@ The latest release can be played on https://tsukiweb.holofield.fr.
 ## 0.2.1 roadmap
 - [x] Include more languages
 - [x] Actually, make languages addition easier
-- [ ] Replay scene goes back to previous page when completed
+- [x] Replay scene goes back to previous page when completed
+- [ ] Need fix: s57 (day 2), in Japanese leads to a black screen
+  - Issue is caused by an instruction omission in the Japanese script
 
 ## 0.2.2 roadmap
 - [ ] Title menu BGM
