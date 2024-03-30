@@ -19,7 +19,6 @@ Need check, may have been fixed already:
 
 Accessibility related features:
 - [ ] Font choice
-- [ ] Display music name
 
 Might do:
 - [ ] Savedata transfer via QR code or syncing with user files
