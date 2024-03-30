@@ -12,12 +12,10 @@ Need check, may have been fixed already:
 ## future versions
 - [ ] Full keyboard navigation
 - [ ] Gamepad navigation
-- [ ] Play a scene the player has already unlocked in the Scenes menu
 - [ ] Go to next scene button
 - [ ] Mark text as read and prevent skipping unread text. An option should be added to allow the fast forward of unread text
 - [ ] PWA prompt to load the `.thweb` or `.thfull` selected by the user outside of the PWA
 - [ ] Add rel='noreferrer' to TsukiRe url
-- [ ] Lazy load flowchart images
 
 Accessibility related features:
 - [ ] Font choice
