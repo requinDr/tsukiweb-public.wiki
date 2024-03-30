@@ -13,7 +13,6 @@ Need check, may have been fixed already:
 - [ ] Full keyboard navigation
 - [ ] Gamepad navigation
 - [ ] Play a scene the player has already unlocked in the Scenes menu
-- [ ] A long press on mobile should engage fast forward after a few seconds and disable it as soon as the finger leaves the screen
 - [ ] Go to next scene button
 - [ ] Mark text as read and prevent skipping unread text. An option should be added to allow the fast forward of unread text
 - [ ] PWA prompt to load the `.thweb` or `.thfull` selected by the user outside of the PWA
