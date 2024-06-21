@@ -52,3 +52,15 @@ Edit `public/static/languages.json` and add something like this:
 `dir`: the name of your translation directory.  
 `last-update`: change it to refresh the browser cache if needed.  
 `fallback`: Optional, for latin translation you probably wan't to fallback to a language like english when something is missing, rather than Japanese.
+
+
+### What files should be included in your PR:
+```
+    └── en-mm/
+        ├── game.json
+        ├── lang.json
+        └── fullscript_en-mm.txt
+    └── languages.json
+```
+You can see that instead of the generated scenes used by the game, we are asking for their source as `fullscript_folder-name.txt`.
+By doing so we are able to update the scenes by ourselves if changes are made on the preprocessing.
