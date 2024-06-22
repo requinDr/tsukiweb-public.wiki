@@ -1,13 +1,12 @@
 # Port of the original Tsukihime story to React
 The latest release can be played on https://tsukiweb.holofield.fr.
 
-## 0.2.2 roadmap
+## 0.2.3 roadmap
 - [ ] Title menu BGM
 
 Need check, may have been fixed already:
 - [ ] (21/01/2024) Day 7 of Ciel route is missing some scenes
 - [ ] (16/01/2024) Can't access Ciel sensei lesson 29
-- [ ] (16/01/2024) Missing gallery CGs
 
 ## future versions
 - [ ] Full keyboard navigation
@@ -15,7 +14,6 @@ Need check, may have been fixed already:
 - [ ] Go to next scene button
 - [ ] Mark text as read and prevent skipping unread text. An option should be added to allow the fast forward of unread text
 - [ ] PWA prompt to load the `.thweb` or `.thfull` selected by the user outside of the PWA
-- [ ] Add rel='noreferrer' to TsukiRe url
 
 Accessibility related features:
 - [ ] Font choice
