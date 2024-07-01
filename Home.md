@@ -1,14 +1,17 @@
 # Port of the original Tsukihime story to React
-The latest release can be played on https://tsukiweb.holofield.fr.
+The latest release can be played on https://tsukiweb.holofield.fr.  
+Test latest changes https://tsukidev.holofield.fr.
 
 ## 0.2.3 roadmap
-- [ ] Title menu BGM
+- [x] copy/share scene link
 
 Need check, may have been fixed already:
+- [ ] (22/03/2024) Day 2 scene leading to black screen
 - [ ] (21/01/2024) Day 7 of Ciel route is missing some scenes
 - [ ] (16/01/2024) Can't access Ciel sensei lesson 29
 
 ## future versions
+- [ ] Title menu BGM
 - [ ] Full keyboard navigation
 - [ ] Gamepad navigation
 - [ ] Go to next scene button
@@ -19,6 +22,7 @@ Accessibility related features:
 - [ ] Font choice
 
 Might do:
+- [ ] Censor ig CG option
 - [ ] Savedata transfer via QR code or syncing with user files
 - [ ] Compress save files
 - [ ] CDN
