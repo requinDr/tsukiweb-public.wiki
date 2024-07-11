@@ -2,9 +2,6 @@
 The latest release can be played on https://tsukiweb.holofield.fr.  
 Test latest changes https://tsukidev.holofield.fr.
 
-## 0.2.3 roadmap
-- [x] copy/share scene link
-
 Need check, may have been fixed already:
 - [ ] (22/03/2024) Day 2 scene leading to black screen
 - [ ] (21/01/2024) Day 7 of Ciel route is missing some scenes
