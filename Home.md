@@ -8,7 +8,6 @@ Need check, may have been fixed already:
 - [ ] (16/01/2024) Can't access Ciel sensei lesson 29
 
 ## future versions
-- [ ] Title menu BGM
 - [ ] Full keyboard navigation
 - [ ] Gamepad navigation
 - [ ] Go to next scene button
