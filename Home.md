@@ -2,9 +2,6 @@
 The latest release can be played on https://tsukiweb.holofield.fr.  
 Test latest changes https://tsukidev.holofield.fr.
 
-Need check, may have been fixed already:
-- [ ] (22/03/2024) Day 2 scene leading to black screen
-- [ ] (16/01/2024) Can't access Ciel sensei lesson 29
 
 ## future versions
 - [ ] Full keyboard navigation
