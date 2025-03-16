@@ -89,7 +89,7 @@ Go to `tools/generate-thumbnails` and execute `node generate_spritesheets.js`. I
 ### Folders `static/<language>/CD_everafter`, `.../CD_original`, `.../CD_tsukibako`
 > The following assume you have bought the CD and have the tracks in .flac. If you aren't sure you have the right files you can [listen to them](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction)
 
-We need to convert them to .opus at the moment it seems to be the best audio format for the web.
+We need to convert the .flac files to .opus. At the moment it seems to be the best audio format for the web.
 For that I used the official tool: [opus-codec.org](https://opus-codec.org/downloads/)  
 Here is my .bat script to convert them all in one go.
 ```bat
