@@ -68,7 +68,7 @@ waifu2x settings:
   - Input: your original bg/event/tachi
   - Ouput: png
   - bits: 8
-  - conversion mode: reduce noise and size increase (not sure about the english name, but at the moment it's the first option)
+  - conversion mode: noise reduction and size increase (not sure about the english name, but at the moment it's the first option)
   - noise reduction: 1
   - size increase: 2
   - Model: cUnet  
@@ -83,7 +83,70 @@ settings:
     - Settings: Format 444, Speed 1, Color min 0 max **50**, Alpha min 0 max 50
 ```
 
-### Folder `flowchart-spritesheet`
+### Folder `static/<language>/flowchart-spritesheet`
 Go to `tools/generate-thumbnails` and execute `node generate_spritesheets.js`. It will create all thumbnails in `output folder`, you just need to move them to `static/jp/flowchart-spritesheet`
 
 ## Audio
+### Folders `static/<language>/CD_everafter`, `.../CD_original`, `.../CD_tsukibako`
+> The following assume you have bought the CD and have the tracks in .flac. If you aren't sure you have the right files you can [listen to them](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction)
+
+We need to convert them to .opus at the moment it seems to be the best audio format for the web.
+For that I used the official tool: [opus-codec.org](https://opus-codec.org/downloads/)  
+Here is my .bat script to convert them all in one go.
+```bat
+@echo off
+setlocal enabledelayedexpansion
+
+for %%f in (*.flac) do (
+    set "input=%%f"
+    set "output=%%~nf.opus"
+    opusenc.exe --music --bitrate 96 "!input!" "!output!"
+)
+
+endlocal
+pause
+
+```
+
+Then, thanks to Safari that doesn't support playing opus files directly, we need to put them in a .webm container.  
+To do that I use [ffmpeg](https://www.ffmpeg.org/download.html) 7.0.2 (but any newer version should work the same).
+Once more here is my .bat script (don't forget to change the ffmpeg_path to match yours).
+```bat
+@echo off
+setlocal enabledelayedexpansion
+
+rem Define the path to ffmpeg executable
+set ffmpeg_path="ffmpeg-7.0.2-essentials_build/bin/ffmpeg.exe"
+
+rem Loop through all .wav files in the current directory
+for %%f in (*.wav) do (
+    set "input=%%f"
+    set "output=%%~nf.webm"
+    !ffmpeg_path! -i "!input!" -c:a libopus "!output!"
+)
+
+endlocal
+pause
+```
+
+### Folder `static/<language>/wave`
+They are the sound effects. Once extracted from your game, we will use ffmpeg again. Here is my .bat script
+```bat
+@echo off
+setlocal enabledelayedexpansion
+
+rem Define the path to ffmpeg executable
+set ffmpeg_path="ffmpeg-7.0.2-essentials_build/bin/ffmpeg.exe"
+
+rem Loop through all .wav files in the current directory
+for %%f in (*.wav) do (
+    set "input=%%f"
+    set "output=%%~nf.webm"
+    !ffmpeg_path! -i "!input!" -c:a libopus "!output!"
+)
+
+endlocal
+pause
+```
+
+At the moment of writing, both wave and CD folders have .mp3 and .wav files fallbacks, but I plan on removing them, they are inefficient and are currently used 0% of the time
