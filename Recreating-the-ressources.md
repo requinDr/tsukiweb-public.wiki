@@ -36,7 +36,7 @@ The full translations are in this repository, to generate the scenes files you j
 At the moment we have every images in .webp and .avif.
 > If you plan on playing with an up to date browser, you can skip generating the .webp.
 
-The following assume you have extracted the assets from your game and that you were able to get the sprites (tachi folder) with transparency... They are jpg with their mask on the right side. I did it with photoshop, but I hope I'll make a script later.
+The following assume you have extracted the assets from your game and that you were able to get the sprites (tachi folder) with transparency... They are jpg with their mask on the right side. I did it with photoshop, but I hope to make a script later.
 
 ### Folder: `static/<language>/image`  
 It contains 3 folders, `bg`, `event` and `tachi`, same as the original.  
