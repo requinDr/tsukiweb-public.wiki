@@ -23,9 +23,9 @@ static/
 ├─ .../
 ```
 A few things to know before:  
-- Every translation work with a system of fallback. We aren't duplicating ressources, what isn't found in the english folder will be taken for jp (eg the images and sound)
+- Every translation work with a system of fallback. We aren't duplicating ressources, what isn't found in the english folder will be taken from jp (eg the images and sound).
 - The folders were originally named to be coherent with the original game folders name.
-- The following is meant to be placed in the `jp` folder
+- The following is meant to be placed in the `jp` folder.
 
 ## Scenes text
 ### Folder: `static/<language>/scenes`
