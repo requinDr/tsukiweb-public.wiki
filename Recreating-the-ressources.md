@@ -44,7 +44,7 @@ We need to convert them to .avif, which is a newer image file format. It keeps f
 To batch convert I use the free [xnconvert](https://www.xnview.com/fr/xnconvert/)  
 Here are the settings:
 ```
-  - input: your original bg/event/tachi
+  - input: your original bg/event and transparent tachi
   - output:
     - Format: avif
     - Settings: Format 444, Speed 1, Color min 0 max 20, Alpha min 0 max 50
@@ -53,7 +53,7 @@ Here are the settings:
 Same structure as `image`.  
 Here are the settings:
 ```
-  - input: your original bg/event/tachi
+  - input: your original bg/event and transparent tachi
   - output:
     - Format: avif
     - Actions: activate Resize and put width 200px, no gamma correction, Lanczos
@@ -64,7 +64,7 @@ Same structure as `image`.
 These are upscaled images. To upscale I use [waifu2x](https://github.com/lltcggie/waifu2x-caffe/releases).  
 waifu2x settings:  
 ```
-  - Input: your original bg/event/tachi
+  - Input: your original bg/event and transparent tachi
   - Ouput: png
   - bits: 8
   - conversion mode: noise reduction and size increase (not sure about the english name, but at the moment it's the first option)
