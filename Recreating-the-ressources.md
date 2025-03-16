@@ -3,7 +3,7 @@ But some might be interested in reproducing every files or know what settings we
 
 Global structure
 ```
-static/
+public/static/
 ├─ jp/
 │  ├─ CD_everafter/
 │  ├─ CD_original/
