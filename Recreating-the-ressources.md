@@ -114,11 +114,10 @@ Once more here is my .bat script (don't forget to change the ffmpeg_path to matc
 @echo off
 setlocal enabledelayedexpansion
 
-rem Define the path to ffmpeg executable
 set ffmpeg_path="ffmpeg-7.0.2-essentials_build/bin/ffmpeg.exe"
 
-rem Loop through all .wav files in the current directory
-for %%f in (*.wav) do (
+rem Loop through all .opus files in the current directory
+for %%f in (*.opus) do (
     set "input=%%f"
     set "output=%%~nf.webm"
     !ffmpeg_path! -i "!input!" -c:a libopus "!output!"
@@ -134,7 +133,6 @@ They are the sound effects. Once extracted from your game, we will use ffmpeg ag
 @echo off
 setlocal enabledelayedexpansion
 
-rem Define the path to ffmpeg executable
 set ffmpeg_path="ffmpeg-7.0.2-essentials_build/bin/ffmpeg.exe"
 
 rem Loop through all .wav files in the current directory
