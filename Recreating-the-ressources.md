@@ -29,7 +29,7 @@ A few things to know before:
 
 ## Scenes text
 ### Folder: `static/<language>/scenes` 
-The full translations are in this repository, to generate the scenes files you just need to go to `tools/script-convert/` and execute `node tsukihime.js`. Il will create and place every scenes in their respective folder.
+The full translations are in this repository, to generate the scenes files you just need to go to [tools/script-convert](https://github.com/requinDr/tsukiweb-public/tree/main/tools/script-convert) and execute `node tsukihime.js`. Il will create and place every scenes in their respective folder.
 > As mentioned at the beginning, if you plan to play in Japanese you will need to get the `fullscript_jp.txt` yourself from the original game you bought.
 
 ## Images
