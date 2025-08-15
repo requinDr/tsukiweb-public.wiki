@@ -26,15 +26,15 @@ Here is the general structure of a translation:
             └── ...
 ```
 Required:  
-`en-mm`: the translation id. Sould be prefixed by two letters for the language, a - and then the author.  
-`game.json`: contains the translation for game related translation (scenes title `arc.nsa` -> `image/word`, credits).  
-`lang.json`: translation for the web UI. Can also specify the assets to overwrite (it's often just tachi/osiete.webp).  
+- `en-mm`: the translation id. Sould be prefixed by two letters for the language, a - and then the author.  
+- `game.json`: contains the translation for game related translation (scenes title `arc.nsa` -> `image/word`, credits).  
+- `lang.json`: translation for the web UI. Can also specify the assets to overwrite (it's often just tachi/osiete.webp).  
 
 Optional:  
-`image`: folder for the images used to overwrite the default (orginal size, in .webp preferably).  
-`image_x2`: two times upscaled images (existing assets have been upscaled using [waifu2x](https://github.com/requinDr/tsukiweb-public/wiki/Recreating-the-ressources#folder-staticlanguageimage_x2)).  
+- `image`: folder for the images used to overwrite the default (orginal size, in .webp preferably).  
+- `image_x2`: two times upscaled images (existing assets have been upscaled using [waifu2x](https://github.com/requinDr/tsukiweb-public/wiki/Recreating-the-ressources#folder-staticlanguageimage_x2)).  
 Not needed for a PR:  
-`scenes`: all translated scenes. They are easily obtained by automatically splitting the full script (make sure it's in UTF-8!) using https://github.com/requinDr/tsukiweb-public/blob/main/script-convert/script-convert.js
+- `scenes`: all translated scenes. They are easily obtained by automatically splitting the full script (make sure it's in UTF-8!) using https://github.com/requinDr/tsukiweb-public/blob/main/script-convert/script-convert.js
 
 ### Make the translation visible by the app
 Edit `public/static/languages.json` and add something like this:
@@ -48,12 +48,12 @@ Edit `public/static/languages.json` and add something like this:
     "fallback": "en-mm"
   }
 ```
-`locale`: the locale of the translation. [List of locales](https://help.sap.com/docs/SAP_BUSINESSOBJECTS_BUSINESS_INTELLIGENCE_PLATFORM/09382741061c40a989fae01e61d54202/46758c5e6e041014910aba7db0e91070.html)  
-`display-name`: the language name, in its native language.  
-`authors`: specify the name of the amazing group or person that made the translation. Should be kept short.  
-`dir`: the name of your translation directory (in latin, non accentuated characters).  
-`last-update`: change it to refresh the browser cache if needed.  
-`fallback`: Optional, for latin translation you probably wan't to fallback to a language like english when something is missing, rather than Japanese.
+- `locale`: the locale of the translation. [List of locales](https://help.sap.com/docs/SAP_BUSINESSOBJECTS_BUSINESS_INTELLIGENCE_PLATFORM/09382741061c40a989fae01e61d54202/46758c5e6e041014910aba7db0e91070.html)  
+- `display-name`: the language name, in its native language.  
+- `authors`: specify the name of the amazing group or person that made the translation. Should be kept short.  
+- `dir`: the name of your translation directory (in latin, non accentuated characters).  
+- `last-update`: change it to refresh the browser cache if needed.  
+- `fallback`: Optional, for latin translation you probably wan't to fallback to a language like english when something is missing, rather than Japanese.
 
 Note: to test a local language you might need to remove the proxy in `vite.config.ts`. Also clear the `languages` key in the browser local storage or open in a private tab.
 
