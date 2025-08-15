@@ -36,7 +36,7 @@ The full translations are in this repository, to generate the scenes files you j
 At the moment we have every images in .webp and .avif.
 > If you plan on playing with an up to date browser, you can skip generating the .webp.
 
-The following assume you have extracted the assets from your game and that you were able to get the sprites (tachi folder) with transparency... They are jpg with their mask on the right side. I did it with photoshop, but I hope to make a script later.
+The following assume you have extracted the assets from your game and that you were able to get the sprites (tachi folder) with transparency... They are jpg with their mask on the right side. We were able to it with photoshop, but ended making a [script](https://github.com/requinDr/tsukiweb-public/tree/main/tools/sprites-transparency) that can do it.
 
 ### Folder: `static/<language>/image`  
 It contains 3 folders, `bg`, `event` and `tachi`, same as the original.  
@@ -90,8 +90,8 @@ Go to `tools/generate-thumbnails` and execute `node generate_spritesheets.js`. I
 > The following assume you have bought the CD and have the tracks in .flac. If you aren't sure you have the right files you can [listen to them](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction)
 
 We need to convert the .flac files to .opus. At the moment it seems to be the best audio format for the web.
-For that I used the official tool: [opus-codec.org](https://opus-codec.org/downloads/)  
-Here is my .bat script to convert them all in one go.
+For that we used the official tool: [opus-codec.org](https://opus-codec.org/downloads/)  
+Here is a .bat script to convert them all in one go.
 ```bat
 @echo off
 setlocal enabledelayedexpansion
@@ -108,15 +108,14 @@ pause
 ```
 
 Then, thanks to Safari that doesn't support playing opus files directly, we need to put them in a .webm container.  
-To do that I use [ffmpeg](https://www.ffmpeg.org/download.html) 7.0.2 (but any newer version should work the same).
-Once more here is my .bat script (don't forget to change the ffmpeg_path to match yours).
+To do that we use [ffmpeg](https://www.ffmpeg.org/download.html) 7.0.2 (but any newer version should work the same).  
+Once more here is a .bat script (don't forget to change the ffmpeg_path to match yours).
 ```bat
 @echo off
 setlocal enabledelayedexpansion
 
 set ffmpeg_path="ffmpeg-7.0.2-essentials_build/bin/ffmpeg.exe"
 
-rem Loop through all .opus files in the current directory
 for %%f in (*.opus) do (
     set "input=%%f"
     set "output=%%~nf.webm"
@@ -128,14 +127,14 @@ pause
 ```
 
 ### Folder `static/<language>/wave`
-They are the sound effects. Once extracted from your game, we will use ffmpeg again. Here is my .bat script
+They are the sound effects. Once extracted from your game, we will use ffmpeg again.  
+Here is a .bat script  
 ```bat
 @echo off
 setlocal enabledelayedexpansion
 
 set ffmpeg_path="ffmpeg-7.0.2-essentials_build/bin/ffmpeg.exe"
 
-rem Loop through all .wav files in the current directory
 for %%f in (*.wav) do (
     set "input=%%f"
     set "output=%%~nf.webm"
@@ -146,4 +145,4 @@ endlocal
 pause
 ```
 
-At the moment of writing, both wave and CD folders have .mp3 and .wav files fallbacks, but I plan on removing them, they are inefficient and are currently used 0% of the time
+At the moment of writing, both wave and CD folders have .mp3 and .wav files fallbacks, but we plan on removing them, they are inefficient and are currently used 0% of the time
