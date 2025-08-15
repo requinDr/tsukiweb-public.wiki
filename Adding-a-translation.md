@@ -33,7 +33,7 @@ Required for a PR:
 - `fullscript_en-mm.txt`: the source of the translation.
 
 Optional:  
-- `image/`: folder for the images used to overwrite the default |orginal size, in .webp preferably](https://github.com/requinDr/tsukiweb-public/wiki/Recreating-the-ressources/_edit#images).  
+- `image/`: folder for the images used to overwrite the default [original size, in .webp preferably](https://github.com/requinDr/tsukiweb-public/wiki/Recreating-the-ressources/_edit#images).  
 - `image_x2/`: two times upscaled images (existing assets have been upscaled using [waifu2x](https://github.com/requinDr/tsukiweb-public/wiki/Recreating-the-ressources#folder-staticlanguageimage_x2)).  
 
 Not wanted for a PR:  
