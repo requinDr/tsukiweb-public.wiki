@@ -33,8 +33,8 @@ Required for a PR:
 - `fullscript_en-mm.txt`: the source of the translation.
 
 Optional:  
-- `image`: folder for the images used to overwrite the default (orginal size, in .webp preferably).  
-- `image_x2`: two times upscaled images (existing assets have been upscaled using [waifu2x](https://github.com/requinDr/tsukiweb-public/wiki/Recreating-the-ressources#folder-staticlanguageimage_x2)).  
+- `image/`: folder for the images used to overwrite the default (orginal size, in .webp preferably).  
+- `image_x2/`: two times upscaled images (existing assets have been upscaled using [waifu2x](https://github.com/requinDr/tsukiweb-public/wiki/Recreating-the-ressources#folder-staticlanguageimage_x2)).  
 
 Not wanted for a PR:  
 - `scenes`: all translated scenes. They are easily obtained by automatically splitting the full script (make sure it's in UTF-8!) using [tools/script-convert](https://github.com/requinDr/tsukiweb-public/tree/main/tools/script-convert).
