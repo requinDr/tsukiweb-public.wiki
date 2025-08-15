@@ -7,13 +7,14 @@
 > You made a translation and wan't to make it available but don't know how? Please get in touch
 
 ## How to add a translation
-Here is the general structure of a translation:  
+Here is the general structure of a translation folder:  
 ```
 .
 └── static/
     └── en-mm/
         ├── game.json
         ├── lang.json
+        ├── fullscript_en-mm.txt
         ├── image/
         │   └── tachi/
         │       └── osiete.webp
@@ -26,9 +27,10 @@ Here is the general structure of a translation:
             └── ...
 ```
 Required for a PR:  
-- `en-mm`: the translation id. Sould be prefixed by two letters for the language, a - and then the author.  
+- `en-mm/`: folder named with the translation id. Sould be prefixed by two letters for the language, a - and then the author.  
 - `game.json`: contains the translation for game related translation (scenes title `arc.nsa` -> `image/word`, credits).  
 - `lang.json`: translation for the web UI. Can also specify the assets to overwrite (more about that at the end of the page).  
+- `fullscript_en-mm.txt`: the source of the translation.
 
 Optional:  
 - `image`: folder for the images used to overwrite the default (orginal size, in .webp preferably).  
