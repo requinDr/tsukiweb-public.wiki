@@ -28,10 +28,11 @@ Here is the general structure of a translation:
 Required:  
 `en-mm`: the translation id. Sould be prefixed by two letters for the language, a - and then the author.  
 `game.json`: contains the translation for game related translation (scenes title `arc.nsa` -> `image/word`, credits).  
-`lang.json`: translation for the web UI. Can also specify the assets to overwrite (it's often just osiete.webp).  
+`lang.json`: translation for the web UI. Can also specify the assets to overwrite (it's often just tachi/osiete.webp).  
+
 Optional:  
-`image`: folder for the image used to overwrite the default (orginal size, in .webp preferably).  
-`image_x2`: two times upscaled image (existing assets have been upscaled using [waifu2x](https://github.com/lltcggie/waifu2x-caffe/releases)).  
+`image`: folder for the images used to overwrite the default (orginal size, in .webp preferably).  
+`image_x2`: two times upscaled images (existing assets have been upscaled using [waifu2x](https://github.com/requinDr/tsukiweb-public/wiki/Recreating-the-ressources#folder-staticlanguageimage_x2)).  
 Not needed for a PR:  
 `scenes`: all translated scenes. They are easily obtained by automatically splitting the full script (make sure it's in UTF-8!) using https://github.com/requinDr/tsukiweb-public/blob/main/script-convert/script-convert.js
 
@@ -54,6 +55,7 @@ Edit `public/static/languages.json` and add something like this:
 `last-update`: change it to refresh the browser cache if needed.  
 `fallback`: Optional, for latin translation you probably wan't to fallback to a language like english when something is missing, rather than Japanese.
 
+Note: to test a local language you might need to remove the proxy in `vite.config.ts`. Also clear the `languages` key in the browser local storage or open in a private tab.
 
 ### What files should be included in your PR
 ```
@@ -65,4 +67,4 @@ Edit `public/static/languages.json` and add something like this:
 ```
 You can see that instead of the generated scenes used by the game, we are asking for their source as `fullscript_folder-name.txt`.
 By doing so we are able to update the scenes by ourselves if changes are made on the preprocessing.
-> Usually the only overwritten image is `tachi/Osiete.jpg`. Due to the work it requires (masking, upscaling and conversion), you can attach the file in the PR conversation and we will take care of it
+> Usually the only overwritten image is `tachi/osiete.jpg`. Due to the work it requires (masking, upscaling and conversion), you can attach the file in the PR conversation and we will take care of it
