@@ -39,7 +39,7 @@ Not wanted for a PR:
 
 ### Make the translation visible by the app
 Edit `public/static/languages.json` and add something like this:
-```
+```json
   "it-riffour": {
     "locale": "it-IT",
     "display-name": "Italiano",
