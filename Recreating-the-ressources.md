@@ -94,7 +94,7 @@ Thanks to Safari that doesn't support playing opus files directly, we also need 
 
 To do that we use [ffmpeg](https://www.ffmpeg.org/download.html) 7.0.2 (but any newer version should work the same). 
 
-Here is a .bat script to convert them all in one go.
+Here is a .bat script to convert all files in one go.
 ```bat
 @echo off
 setlocal enabledelayedexpansion
