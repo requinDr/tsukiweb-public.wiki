@@ -82,7 +82,7 @@ settings:
   - input: your original bg/event and transparent tachi
   - output:
     - Format: avif
-    - Settings: Format 444, Speed 1, Color min 0 max **50**, Alpha min 0 max 50
+    - Settings: Format 444, Speed 1, Color min 0 max 50, Alpha min 0 max 50
 ```
 
 ### Folder `static/<language>/flowchart-spritesheet`
