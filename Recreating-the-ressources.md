@@ -39,7 +39,7 @@ At the moment we have every images in .webp and .avif.
 > If you plan on playing with an up to date browser, you can skip generating the .webp.
 
 > [!IMPORTANT]
-> The following assume you have extracted the assets from your game and that you were able to get the sprites (tachi folder) with transparency... They are jpg with their mask on the right side. You can make them transparent using [this script](https://github.com/requinDr/tsukiweb-public/tree/main/tools/sprites-transparency). Execute `node index.js` to create the folders, then place your tachi files in the input folder, reexecute and get the result in output.
+> The following assume you have extracted the assets from your game and that you were able to get the sprites (tachi folder) with transparency... They are jpg with their mask on the right side. You can make them transparent executing [tools/sprites-transparency/index.js](https://github.com/requinDr/tsukiweb-public/blob/main/tools/sprites-transparency/index.js). Place your tachi files in the input folder, execute and get the result in output.
 
 ### Folder: `static/<language>/image`  
 It contains 3 folders, `bg`, `event` and `tachi`, same as the original.  
@@ -125,4 +125,4 @@ Sound effects for Plus-Disc, work the same as /wave.
 
 <hr>
 
-<a name="anchor"></a>Avif is a newer image file format that is getting a growing browser support. It keeps files small while maintaining excellent quality. For Tsukihime we found that it does both better than WebP.
+<a name="avif"></a>Avif is a newer image file format that is getting a growing browser support. It keeps files small while maintaining excellent quality. For Tsukihime we found that it does both better than WebP.
