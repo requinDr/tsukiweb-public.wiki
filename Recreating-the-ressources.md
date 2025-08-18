@@ -60,7 +60,7 @@ Here are the settings:
   - output:
     - Format: avif
     - Actions: activate Resize and put width 200px, no gamma correction, Lanczos
-    - Settings: Format 444, Speed 1, Color min 0 max **55**, Alpha min 0 max 50
+    - Settings: Format 444, Speed 1, Color min 0 max 55, Alpha min 0 max 50
 ```
 ### Folder: `static/<language>/image_x2`  
 Same structure as `image`.  
