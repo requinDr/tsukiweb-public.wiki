@@ -23,7 +23,7 @@ public/static
 ├─ en-mm
 ├─ ...
 ```
-- Every translation work with a system of fallback. We aren't duplicating ressources, what isn't found in the english folder will be taken from jp (eg the images and sound).
+- Every translation work with a system of fallback. What does not need to be modified for a language (e.g., sounds and images) will use the fallback language files, defaulting to the Japanese ones. More info [here](https://github.com/requinDr/tsukiweb-public/wiki/Adding-a-translation).
 - The folders were originally named to be coherent with the original game folders name.
 - The following is meant to be placed in the `jp` folder.
 
