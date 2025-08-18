@@ -86,40 +86,23 @@ settings:
 Go to `tools/generate-thumbnails` and execute `node generate_spritesheets.js`. It will create all thumbnails in `output folder`, you just need to move them to `static/jp/flowchart-spritesheet`
 
 ## Audio
-### Folders `static/<language>/CD_everafter`, `.../CD_original`, `.../CD_tsukibako`
-> The following assume you have bought the CD and have the tracks in .flac. If you aren't sure you have the right files you can [listen to them](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction)
+### Folders `static/<language>/CD_everafter`, `CD_original`, `CD_tsukibako`
+> We recommend getting the .flac version of the tracks for better quality. They are in the audio CD you may have bought .If you aren't sure you have the right files you can [listen to them](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction)
 
-We need to convert the .flac files to .opus. At the moment it seems to be the best audio format for the web.
-For that we used the official tool: [opus-codec.org](https://opus-codec.org/downloads/)  
+We need to convert the audio files to .opus. At the moment it seems to be the best audio format for the web.  
+Thanks to Safari that doesn't support playing opus files directly, we also need to put the opus files in a .webm container.
+
+To do that we use [ffmpeg](https://www.ffmpeg.org/download.html) 7.0.2 (but any newer version should work the same). 
+
 Here is a .bat script to convert them all in one go.
 ```bat
 @echo off
 setlocal enabledelayedexpansion
 
-for %%f in (*.flac) do (
-    set "input=%%f"
-    set "output=%%~nf.opus"
-    opusenc.exe --music --bitrate 96 "!input!" "!output!"
-)
-
-endlocal
-pause
-
-```
-
-Then, thanks to Safari that doesn't support playing opus files directly, we need to put them in a .webm container.  
-To do that we use [ffmpeg](https://www.ffmpeg.org/download.html) 7.0.2 (but any newer version should work the same).  
-Once more here is a .bat script (don't forget to change the ffmpeg_path to match yours).
-```bat
-@echo off
-setlocal enabledelayedexpansion
-
-set ffmpeg_path="ffmpeg-7.0.2-essentials_build/bin/ffmpeg.exe"
-
-for %%f in (*.opus) do (
-    set "input=%%f"
-    set "output=%%~nf.webm"
-    !ffmpeg_path! -i "!input!" -c:a libopus "!output!"
+for %%f in (*.flac *.ogg *.wav) do (
+  set "input=%%f"
+  set "output=%%~nf.webm"
+  ffmpeg.exe -i "!input!" -c:a libopus -b:a 96k -vbr on -mapping_family 0 -compression_level 10 -application audio -map_metadata -1 -f webm "!output!"
 )
 
 endlocal
@@ -127,22 +110,9 @@ pause
 ```
 
 ### Folder `static/<language>/wave`
-They are the sound effects. Once extracted from your game, we will use ffmpeg again.  
-Here is a .bat script  
-```bat
-@echo off
-setlocal enabledelayedexpansion
+They are the sound effects. Once extracted from your game, we will use ffmpeg again to get them in opus inside a webm container.  
+You can reuse the bat script above.
 
-set ffmpeg_path="ffmpeg-7.0.2-essentials_build/bin/ffmpeg.exe"
 
-for %%f in (*.wav) do (
-    set "input=%%f"
-    set "output=%%~nf.webm"
-    !ffmpeg_path! -i "!input!" -c:a libopus "!output!"
-)
-
-endlocal
-pause
-```
-
-At the moment of writing, both wave and CD folders have .mp3 and .wav files fallbacks, but we plan on removing them, they are inefficient and are currently used 0% of the time
+### Folder `static/<language>/wave-pd`
+Sound effects for Plus-Disc, work the same as /wave.
