@@ -4,6 +4,7 @@
 - If still actives, the authors of the translation should grant permission for their translation to be used
 - Assets aren't provided on this repo, only json files
 
+> [!NOTE]
 > You made a translation and wan't to make it available but don't know how? Please get in touch
 
 ## How to add a translation
@@ -70,4 +71,6 @@ Note: to test a local language you might need to remove the proxy in `vite.confi
 ```
 You can see that instead of the generated scenes used by the game, we are asking for their source as `fullscript_folder-name.txt`.
 By doing so we are able to update the scenes by ourselves if changes are made on the preprocessing.
+
+> [!NOTE]
 > Usually the only overwritten image is `tachi/osiete.jpg`. Due to the work it requires (masking, upscaling and conversion), you can attach the file in the PR conversation and we will take care of it
