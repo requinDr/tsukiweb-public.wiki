@@ -29,7 +29,7 @@ public/static
 
 ## Scenes
 ### Folder: `static/<language>/scenes` 
-The full translations are in this repository, to generate the scenes files you just need to go to [tools/script-convert](https://github.com/requinDr/tsukiweb-public/tree/main/tools/script-convert) and execute `node tsukihime.js`. Il will create and place every scenes in their respective folder.
+The full translations are in this repository, to generate the scenes files you just need to go to [tools/script-convert/index.js](https://github.com/requinDr/tsukiweb-public/blob/main/tools/script-convert/index.js) and execute `node index.js`. Il will create and place every scenes in their respective folder.
 > [!WARNING]
 > As mentioned at the beginning, if you plan to play in Japanese you will need to obtain the `fullscript_jp.txt` yourself from the original game you purchased.
 
@@ -39,7 +39,7 @@ At the moment we have every images in .webp and .avif.
 > If you plan on playing with an up to date browser, you can skip generating the .webp.
 
 > [!IMPORTANT]
-> The following assume you have extracted the assets from your game and that you were able to get the sprites (tachi folder) with transparency... They are jpg with their mask on the right side. You can make them transparent executing [tools/sprites-transparency/index.js](https://github.com/requinDr/tsukiweb-public/blob/main/tools/sprites-transparency/index.js). Place your tachi files in the input folder, execute and get the result in output.
+> The following assume you have extracted the assets from your game and that you were able to get the sprites (tachi folder) with transparency. They are jpg with their mask on the right side. You can make them transparent by executing [tools/sprites-transparency/index.js](https://github.com/requinDr/tsukiweb-public/blob/main/tools/sprites-transparency/index.js). Place your tachi files in the input folder, execute and get the result in output.
 
 ### Folder: `static/<language>/image`  
 It contains 3 folders, `bg`, `event` and `tachi`, same as the original.  
@@ -86,7 +86,7 @@ settings:
 ```
 
 ### Folder `static/<language>/flowchart-spritesheet`
-Go to `tools/generate-thumbnails` and execute `node generate_spritesheets.js`. It will create all thumbnails in `output folder`, you just need to move them to `static/jp/flowchart-spritesheet`
+Go to [tools/generate-thumbnails/index.js](https://github.com/requinDr/tsukiweb-public/blob/main/tools/generate-thumbnails/index.js) and execute `node index.js`. It will create all thumbnails in the correct folders.
 
 ## Audio
 ### Folders `static/<language>/CD_everafter`, `CD_original`, `CD_tsukibako`
