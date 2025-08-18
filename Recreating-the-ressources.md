@@ -3,45 +3,48 @@ But some might be interested in reproducing every files or know what settings we
 
 Global structure
 ```
-public/static/
-├─ jp/
-│  ├─ CD_everafter/
-│  ├─ CD_original/
-│  ├─ CD_tsukibako/
-│  ├─ flowchart-spritesheet/
-│  ├─ image/
-│  │  ├─ bg/
-│  │  ├─ event/
-│  │  ├─ tachi/
-│  ├─ image_thumb/
-│  │  ├─ .../
-│  ├─ image_x2/
-│  │  ├─ .../
-│  ├─ scenes/
-│  ├─ wave/
-├─ en-mm/
-├─ .../
+public/static
+├─ jp
+│  ├─ CD_everafter
+│  ├─ CD_original
+│  ├─ CD_tsukibako
+│  ├─ flowchart-spritesheet
+│  ├─ image
+│  │  ├─ bg
+│  │  ├─ event
+│  │  ├─ tachi
+│  ├─ image_thumb
+│  │  ├─ ...
+│  ├─ image_x2
+│  │  ├─ ...
+│  ├─ scenes
+│  ├─ wave
+│  ├─ wave-pd
+├─ en-mm
+├─ ...
 ```
-A few things to know before:  
 - Every translation work with a system of fallback. We aren't duplicating ressources, what isn't found in the english folder will be taken from jp (eg the images and sound).
 - The folders were originally named to be coherent with the original game folders name.
 - The following is meant to be placed in the `jp` folder.
 
-## Scenes text
+## Scenes
 ### Folder: `static/<language>/scenes` 
 The full translations are in this repository, to generate the scenes files you just need to go to [tools/script-convert](https://github.com/requinDr/tsukiweb-public/tree/main/tools/script-convert) and execute `node tsukihime.js`. Il will create and place every scenes in their respective folder.
-> As mentioned at the beginning, if you plan to play in Japanese you will need to get the `fullscript_jp.txt` yourself from the original game you bought.
+> [!WARNING]
+> As mentioned at the beginning, if you plan to play in Japanese you will need to obtain the `fullscript_jp.txt` yourself from the original game you purchased.
 
 ## Images
 At the moment we have every images in .webp and .avif.
+> [!NOTE]
 > If you plan on playing with an up to date browser, you can skip generating the .webp.
 
-The following assume you have extracted the assets from your game and that you were able to get the sprites (tachi folder) with transparency... They are jpg with their mask on the right side. We were able to it with photoshop, but ended making a [script](https://github.com/requinDr/tsukiweb-public/tree/main/tools/sprites-transparency) that can do it.
+> [!IMPORTANT]
+> The following assume you have extracted the assets from your game and that you were able to get the sprites (tachi folder) with transparency... They are jpg with their mask on the right side. You can make them transparent using [this script](https://github.com/requinDr/tsukiweb-public/tree/main/tools/sprites-transparency). Execute `node index.js` to create the folders, then place your tachi files in the input folder, reexecute and get the result in output.
 
 ### Folder: `static/<language>/image`  
 It contains 3 folders, `bg`, `event` and `tachi`, same as the original.  
-We need to convert them to .avif, which is a newer image file format. It keeps files light while keeping a great quality. It does both better than webp.
-To batch convert I use the free [xnconvert](https://www.xnview.com/fr/xnconvert/)  
+We need to convert the images to [.avif](#avif)  
+To batch convert we use the free [xnconvert](https://www.xnview.com/fr/xnconvert/)  
 Here are the settings:
 ```
   - input: your original bg/event and transparent tachi
@@ -61,7 +64,7 @@ Here are the settings:
 ```
 ### Folder: `static/<language>/image_x2`  
 Same structure as `image`.  
-These are upscaled images. To upscale I use [waifu2x](https://github.com/lltcggie/waifu2x-caffe/releases).  
+These are upscaled images. To upscale we use [waifu2x](https://github.com/lltcggie/waifu2x-caffe/releases).  
 waifu2x settings:  
 ```
   - Input: your original bg/event and transparent tachi
@@ -76,7 +79,7 @@ waifu2x settings:
 Once done we convert them to avif, same as before:  
 settings:
 ```
-  - input: your original bg/event/tachi
+  - input: your original bg/event and transparent tachi
   - output:
     - Format: avif
     - Settings: Format 444, Speed 1, Color min 0 max **50**, Alpha min 0 max 50
@@ -87,7 +90,8 @@ Go to `tools/generate-thumbnails` and execute `node generate_spritesheets.js`. I
 
 ## Audio
 ### Folders `static/<language>/CD_everafter`, `CD_original`, `CD_tsukibako`
-> We recommend getting the .flac version of the tracks for better quality. They are in the audio CD you may have bought .If you aren't sure you have the right files you can [listen to them](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction)
+> [!TIP]
+> We recommend getting the .flac version of the tracks for better quality. They are in the audio CD you may have bought. If you aren't sure you have the right files you can [listen to them](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction)
 
 We need to convert the audio files to .opus. At the moment it seems to be the best audio format for the web.  
 Thanks to Safari that doesn't support playing opus files directly, we also need to put the opus files in a .webm container.
@@ -116,3 +120,9 @@ You can reuse the bat script above.
 
 ### Folder `static/<language>/wave-pd`
 Sound effects for Plus-Disc, work the same as /wave.
+
+
+
+<hr>
+
+<a name="anchor"></a>Avif is a newer image file format that is getting a growing browser support. It keeps files small while maintaining excellent quality. For Tsukihime we found that it does both better than WebP.
