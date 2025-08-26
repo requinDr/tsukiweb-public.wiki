@@ -112,6 +112,7 @@ for %%f in (*.flac *.ogg *.wav) do (
 endlocal
 pause
 ```
+The output should be `track01.webm`, `track02.webm`...
 
 ### Folder `static/<language>/wave`
 They are the sound effects. Once extracted from your game, we will use ffmpeg again to get them in opus inside a webm container.  
