@@ -23,15 +23,18 @@ public/static
 ├─ en-mm
 ├─ ...
 ```
-- Every translation work with a system of fallback. What does not need to be modified for a language (e.g., sounds and images) will use the fallback language files, defaulting to the Japanese ones. More info [here](https://github.com/requinDr/tsukiweb-public/wiki/Adding-a-translation).
+- Every translation work with a system of fallback. The origin for all is the `jp` folder. What does not need to be modified for a language (e.g., sounds and images) will use the fallback language files, defaulting to the Japanese ones. More info [here](https://github.com/requinDr/tsukiweb-public/wiki/Adding-a-translation).
 - The folders were originally named to be coherent with the original game folders name.
-- The following is meant to be placed in the `jp` folder.
+
+## Prerequisites
+- Get a copy of the original game and extract `arc.sar`. You can use many programs, one of them being [ONScripter Tools](https://kaisernet.org/onscripter/).  
+- All languages except Japanese are in this repository. If you plan on playing in Japanese you will need to extract `nscript.dat`, convert it to UTF-8, and rename it to `fullscript_jp.txt`.  
+- By default a proxy fetch the assets from the server so everyone don't have to bother setting everything up. Once you have generated your local assets, open `vite.config.ts` and comment out `proxy`.
 
 ## Scenes
 ### Folder: `static/<language>/scenes` 
 The full translations are in this repository, to generate the scenes files you just need to go to [tools/script-convert/index.js](https://github.com/requinDr/tsukiweb-public/blob/main/tools/script-convert/index.js) and execute `node index.js`. Il will create and place every scenes in their respective folder.
-> [!WARNING]
-> As mentioned at the beginning, if you plan to play in Japanese you will need to obtain the `fullscript_jp.txt` yourself from the original game you purchased.
+
 
 ## Images
 At the moment we have every images in .webp and .avif.
@@ -42,12 +45,12 @@ At the moment we have every images in .webp and .avif.
 > The following assume you have extracted the assets from your game and that you were able to get the sprites (tachi folder) with transparency. They are jpg with their mask on the right side. You can make them transparent by executing [tools/sprites-transparency/index.js](https://github.com/requinDr/tsukiweb-public/blob/main/tools/sprites-transparency/index.js). Place your tachi files in the input folder, execute and get the result in output.
 
 ### Folder: `static/<language>/image`  
-It contains 3 folders, `bg`, `event` and `tachi`, same as the original.  
+It contains 3 folders, `bg`, `event` and `tachi`, same as the original game.  
 We need to convert the images to [.avif](#avif)  
 To batch convert we use the free [xnconvert](https://www.xnview.com/fr/xnconvert/)  
 Here are the settings:
 ```
-  - input: your original bg/event and transparent tachi
+  - input: your original bg, event and tachi (transparent)
   - output:
     - Format: avif
     - Settings: Format 444, Speed 1, Color min 0 max 20, Alpha min 0 max 50
@@ -56,7 +59,7 @@ Here are the settings:
 Same structure as `image`.  
 Here are the settings:
 ```
-  - input: your original bg/event and transparent tachi
+  - input: your original bg, event and tachi (transparent)
   - output:
     - Format: avif
     - Actions: activate Resize and put width 200px, no gamma correction, Lanczos
@@ -65,9 +68,10 @@ Here are the settings:
 ### Folder: `static/<language>/image_x2`  
 Same structure as `image`.  
 These are upscaled images. To upscale we use [waifu2x](https://github.com/lltcggie/waifu2x-caffe/releases).  
-waifu2x settings:  
+You can use `waifu2x-caffe-cui.exe -i "input_folder" -o "output_folder" -m noise_scale -n 1 -s 2 -b 8 -p cudnn -model_dir models-cunet`  
+Or if you want to use the GUI:  
 ```
-  - Input: your original bg/event and transparent tachi
+  - Input: your original bg, event and tachi (transparent)
   - Ouput: png
   - bits: 8
   - conversion mode: noise reduction and size increase (not sure about the english name, but at the moment it's the first option)
@@ -121,9 +125,3 @@ You can reuse the bat script above.
 
 ### Folder `static/<language>/wave-pd`
 Sound effects for Plus-Disc, work the same as /wave.
-
-
-
-<hr>
-
-<a name="avif"></a>Avif is a newer image file format that is getting a growing browser support. It keeps files small while maintaining excellent quality. For Tsukihime we found that it does both better than WebP.
