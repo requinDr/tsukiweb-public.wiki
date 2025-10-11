@@ -33,7 +33,7 @@ public/static
 - By default a proxy fetch the assets from the server so everyone don't have to bother setting everything up. Once you have generated your local assets, open `vite.config.ts` and comment out `proxy`.
 
 ## Scenes
-### Folder: `static/<language>/scenes` 
+### Folder `static/<language>/scenes` 
 The full translations are in this repository, to generate the scenes files you just need to go to [tools/script-convert/index.js](https://github.com/requinDr/tsukiweb-public/blob/main/tools/script-convert/index.js) and execute `node index.js`. Il will create and place every scenes in their respective folder.
 
 
@@ -42,7 +42,7 @@ The full translations are in this repository, to generate the scenes files you j
 > [!NOTE]
 > At the moment we have every images in .webp and .avif. If you plan on playing with an up to date browser, you can skip generating the .webp.
 
-### Folders: `static/<language>/image`, `image_thumb`, `image_x2`   
+### Folders `static/<language>/image`, `image_thumb`, `image_x2`   
 1) Make the sprites transparent  
 Move the `tachi` folder images from the original game to [tools/sprites-transparency/input](https://github.com/requinDr/tsukiweb-public/blob/main/tools/sprites-transparency) and execute `node index.js`.  
 The result in the `output` folder is what we'll use as the `tachi` folder in the next steps.
