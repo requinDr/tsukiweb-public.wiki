@@ -29,6 +29,7 @@ public/static
 ## Prerequisites
 - Get a copy of the original game and extract `arc.sar`. You can use many programs, one of them being [ONScripter Tools](https://kaisernet.org/onscripter/).  
 - All languages except Japanese are in this repository. If you plan on playing in Japanese you will need to extract `nscript.dat`, convert it to UTF-8, and rename it to `fullscript_jp.txt`.  
+- Execute `npm install` at the project root
 - By default a proxy fetch the assets from the server so everyone don't have to bother setting everything up. Once you have generated your local assets, open `vite.config.ts` and comment out `proxy`.
 
 ## Scenes
@@ -37,60 +38,32 @@ The full translations are in this repository, to generate the scenes files you j
 
 
 ## Images
-At the moment we have every images in .webp and .avif.
+
 > [!NOTE]
-> If you plan on playing with an up to date browser, you can skip generating the .webp.
+> At the moment we have every images in .webp and .avif. If you plan on playing with an up to date browser, you can skip generating the .webp.
 
-> [!IMPORTANT]
-> The following assume you have extracted the assets from your game and that you were able to get the sprites (tachi folder) with transparency. They are jpg with their mask on the right side. You can make them transparent by executing [tools/sprites-transparency/index.js](https://github.com/requinDr/tsukiweb-public/blob/main/tools/sprites-transparency/index.js). Place your tachi files in the input folder, execute and get the result in output.
+### Folders: `static/<language>/image`, `image_thumb`, `image_x2`   
+1) Make the sprites transparent  
+Move the `tachi` folder images from the original game to [tools/sprites-transparency/input](https://github.com/requinDr/tsukiweb-public/blob/main/tools/sprites-transparency) and execute `node index.js`.  
+The result in the `output` folder is what we'll use as the `tachi` folder in the next steps.
 
-### Folder: `static/<language>/image`  
-It contains 3 folders, `bg`, `event` and `tachi`, same as the original game.  
-We need to convert the images to [.avif](#avif)  
-To batch convert we use the free [xnconvert](https://www.xnview.com/fr/xnconvert/)  
-Here are the settings:
-```
-  - input: your original bg, event and tachi (transparent)
-  - output:
-    - Format: avif
-    - Settings: Format 444, Speed 1, Color min 0 max 20, Alpha min 0 max 50
-```
-### Folder: `static/<language>/image_thumb`  
-Same structure as `image`.  
-Here are the settings:
-```
-  - input: your original bg, event and tachi (transparent)
-  - output:
-    - Format: avif
-    - Actions: activate Resize and put width 200px, no gamma correction, Lanczos
-    - Settings: Format 444, Speed 1, Color min 0 max 55, Alpha min 0 max 50
-```
-### Folder: `static/<language>/image_x2`  
-Same structure as `image`.  
-These are upscaled images. To upscale we use [waifu2x](https://github.com/lltcggie/waifu2x-caffe/releases).  
-You can use `waifu2x-caffe-cui.exe -i "input_folder" -o "output_folder" -m noise_scale -n 1 -s 2 -b 8 -p cudnn -model_dir models-cunet`  
-Or if you want to use the GUI:  
-```
-  - Input: your original bg, event and tachi (transparent)
-  - Ouput: png
-  - bits: 8
-  - conversion mode: noise reduction and size increase (not sure about the english name, but at the moment it's the first option)
-  - noise reduction: 1
-  - size increase: 2
-  - Model: cUnet  
-```
+2) Place the 3 folders from the original game, `bg`, `event` and `tachi`, inside [tools/convert-images/input](https://github.com/requinDr/tsukiweb-public/blob/main/tools/convert-images)
 
-Once done we convert them to avif, same as before:  
-settings:
+3) Generate the upscaled images for `bg`, `event` and `tachi`  
+To upscale we use [waifu2x](https://github.com/lltcggie/waifu2x-caffe/releases).  
+Execute
 ```
-  - input: your original bg/event and transparent tachi
-  - output:
-    - Format: avif
-    - Settings: Format 444, Speed 1, Color min 0 max 50, Alpha min 0 max 50
-```
+waifu2x-caffe-cui.exe -i "input_folder" -o "output_folder" -m noise_scale -n 1 -s 2 -b 8 -p cudnn -model_dir models-cunet
+```  
+
+Once done, place the output_folder content inside [tools/convert-images/input_x2](https://github.com/requinDr/tsukiweb-public/blob/main/tools/convert-images)   
+
+4) Execute `node index.js` in [tools/convert-images](https://github.com/requinDr/tsukiweb-public/blob/main/tools/convert-images)
+
+5) Move the 3 generated folders inside `output` to `public/static/jp`
 
 ### Folder `static/<language>/flowchart-spritesheet`
-Go to [tools/generate-thumbnails/index.js](https://github.com/requinDr/tsukiweb-public/blob/main/tools/generate-thumbnails/index.js) and execute `node index.js`. It will create all thumbnails in the correct folders.
+Execute `node index.js` in [tools/generate-thumbnails](https://github.com/requinDr/tsukiweb-public/blob/main/tools/generate-thumbnails). It will create all thumbnails in the correct folders.
 
 ## Audio
 ### Folders `static/<language>/CD_everafter`, `CD_original`, `CD_tsukibako`
