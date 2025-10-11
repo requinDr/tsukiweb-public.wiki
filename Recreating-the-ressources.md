@@ -50,8 +50,7 @@ The result in the `output` folder is what we'll use as the `tachi` folder in the
 2) Place the 3 folders from the original game, `bg`, `event` and `tachi`, inside [tools/convert-images/input](https://github.com/requinDr/tsukiweb-public/blob/main/tools/convert-images)
 
 3) Generate the upscaled images for `bg`, `event` and `tachi`  
-To upscale we use [waifu2x](https://github.com/lltcggie/waifu2x-caffe/releases).  
-Execute
+To upscale we use [waifu2x](https://github.com/lltcggie/waifu2x-caffe/releases). Execute:
 ```
 waifu2x-caffe-cui.exe -i "input_folder" -o "output_folder" -m noise_scale -n 1 -s 2 -b 8 -p cudnn -model_dir models-cunet
 ```  
