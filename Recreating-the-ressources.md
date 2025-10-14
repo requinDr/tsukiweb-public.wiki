@@ -27,14 +27,14 @@ public/static
 - The folders were originally named to be coherent with the original game folders name.
 
 ## Prerequisites
-- Get a copy of the original game and extract `arc.sar`. You can use many programs, one of them being [ONScripter Tools](https://kaisernet.org/onscripter/).  
+- Get a copy of the original game and extract `arc.sar`. Extract it by executing `node index.js` inside [tools/extract-sar](https://github.com/requinDr/tsukiweb-public/tree/main/tools)
 - All languages except Japanese are in this repository. If you plan on playing in Japanese you will need to extract `nscript.dat`, convert it to UTF-8, and rename it to `fullscript_jp.txt`.  
 - Execute `npm install` at the project root
 - By default a proxy fetch the assets from the server so everyone don't have to bother setting everything up. Once you have generated your local assets, open `vite.config.ts` and comment out `proxy`.
 
 ## Scenes
 ### Folder `static/<language>/scenes` 
-The full translations are in this repository, to generate the scenes files you just need to go to [tools/script-convert/index.js](https://github.com/requinDr/tsukiweb-public/blob/main/tools/script-convert/index.js) and execute `node index.js`. Il will create and place every scenes in their respective folder.
+The full translations are in this repository, to generate the scenes files you just need to go to [tools/script-convert](https://github.com/requinDr/tsukiweb-public/blob/main/tools/script-convert) and execute `node index.js`. Il will create and place every scenes in their respective folder.
 
 
 ## Images
