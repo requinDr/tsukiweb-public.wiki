@@ -1,18 +1,17 @@
 ## future versions
 - [ ] Full keyboard navigation
 - [ ] Gamepad navigation
-- [ ] Go to next scene button
 - [ ] Mark text as read and prevent skipping unread text. An option should be added to allow the fast forward of unread text
 - [ ] PWA prompt to load the `.thweb` or `.thfull` selected by the user outside of the PWA
+- [ ] Eroskip
 
 Accessibility related features:
 - [ ] Font choice
 
 Might do:
-- [ ] Censor ig CG option
+- [ ] Censor CG CG option
 - [ ] Savedata transfer via QR code or syncing with user files
-- [ ] Compress save files
-- [ ] CDN
+- [ ] SFX on buttons
 
 # For archive purpose
 
