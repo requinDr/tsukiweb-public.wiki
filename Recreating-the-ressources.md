@@ -34,7 +34,7 @@ public/static
 
 ## Scenes
 ### Folder `static/<language>/scenes` 
-The full translations are in this repository, to generate the scenes files you just need to go to [tools/script-convert](https://github.com/requinDr/tsukiweb-public/blob/main/tools/script-convert) and execute `node index.js`. Il will create and place every scenes in their respective folder.
+The full translations are in this repository, to generate the scenes files you just need to go to [tools/convert-scripts](https://github.com/requinDr/tsukiweb-public/blob/main/tools/convert-scripts) and execute `node index.js`. Il will create and place every scenes in their respective folder.
 
 
 ## Images
@@ -44,7 +44,7 @@ The full translations are in this repository, to generate the scenes files you j
 
 ### Folders `static/<language>/image`, `image_thumb`, `image_x2`   
 1) Make the sprites transparent  
-Move the `tachi` folder images from the original game to [tools/sprites-transparency/input](https://github.com/requinDr/tsukiweb-public/blob/main/tools/sprites-transparency) and execute `node index.js`.  
+Move the `tachi` folder images from the original game to [tools/transform-sprites/input](https://github.com/requinDr/tsukiweb-public/blob/main/tools/transform-sprites) and execute `node index.js`.  
 The result in the `output` folder is what we'll use as the `tachi` folder in the next steps.
 
 2) Place the 3 folders from the original game, `bg`, `event` and `tachi`, inside [tools/convert-images/input](https://github.com/requinDr/tsukiweb-public/blob/main/tools/convert-images)
