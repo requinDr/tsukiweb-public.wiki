@@ -9,13 +9,11 @@ public/static
 │  ├─ CD_original
 │  ├─ CD_tsukibako
 │  ├─ flowchart-spritesheet
-│  ├─ image
+│  ├─ images
 │  │  ├─ bg
 │  │  ├─ event
 │  │  ├─ tachi
-│  ├─ image_thumb
-│  │  ├─ ...
-│  ├─ image_x2
+│  ├─ images_thumb
 │  │  ├─ ...
 │  ├─ scenes
 │  ├─ wave
@@ -24,7 +22,6 @@ public/static
 ├─ ...
 ```
 - Every translation work with a system of fallback. The origin for all is the `jp` folder. What does not need to be modified for a language (e.g., sounds and images) will use the fallback language files, defaulting to the Japanese ones. More info [here](https://github.com/requinDr/tsukiweb-public/wiki/Adding-a-translation).
-- The folders were originally named to be coherent with the original game folders name.
 
 ## Prerequisites
 - Get a copy of the original game and extract `arc.sar`. Extract it by executing `node index.js` inside [tools/extract-sar](https://github.com/requinDr/tsukiweb-public/tree/main/tools)
@@ -42,7 +39,7 @@ The full translations are in this repository, to generate the scenes files you j
 > [!NOTE]
 > At the moment we have every images in .webp and .avif. If you plan on playing with an up to date browser, you can skip generating the .webp.
 
-### Folders `static/<language>/image`, `image_thumb`, `image_x2`   
+### Folders `static/<language>/images`, `images_thumb` 
 1) Make the sprites transparent  
 Move the `tachi` folder images from the original game to [tools/transform-sprites/input](https://github.com/requinDr/tsukiweb-public/blob/main/tools/transform-sprites) and execute `node index.js`.  
 The result in the `output` folder is what we'll use as the `tachi` folder in the next steps.
