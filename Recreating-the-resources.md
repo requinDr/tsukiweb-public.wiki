@@ -1,4 +1,4 @@
-As we like the project and don't want it to end sooner than needed, we aren't sharing the original ressources.
+As we like the project and don't want it to end sooner than needed, we aren't sharing the original resources.
 But some might be interested in reproducing every files or know what settings were used.
 
 Global structure
