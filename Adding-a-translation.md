@@ -16,15 +16,12 @@ Here is the general structure of a translation folder:
         ├── game.json
         ├── lang.json
         ├── fullscript_en-mm.txt
-        ├── image/
-        │   └── tachi/
-        │       └── osiete.webp
-        ├── image_x2/
+        ├── images/
         │   └── tachi/
         │       └── osiete.webp
         └── scenes/
-            ├── 201.txt
-            ├── 202.txt
+            ├── s016.txt
+            ├── s017.txt
             └── ...
 ```
 Required for a PR:  
@@ -34,8 +31,7 @@ Required for a PR:
 - `fullscript_en-mm.txt`: the source of the translation.
 
 Optional:  
-- `image/`: folder for the images used to overwrite the default [original size, in .webp preferably](https://github.com/requinDr/tsukiweb-public/wiki/Recreating-the-ressources#folder-staticlanguageimage).  
-- `image_x2/`: two times upscaled images (existing assets have been upscaled using [waifu2x](https://github.com/requinDr/tsukiweb-public/wiki/Recreating-the-ressources#folder-staticlanguageimage_x2)).  
+- `images/`: two times upscaled images (existing assets have been upscaled using [waifu2x](https://github.com/requinDr/tsukiweb-public/wiki/Recreating-the-resources#folders-staticlanguageimages-images_thumb)).  
 
 Not wanted for a PR:  
 - `scenes`: all translated scenes. They are easily obtained by automatically splitting the full script (make sure it's in UTF-8!) using [tools/script-convert](https://github.com/requinDr/tsukiweb-public/tree/main/tools/script-convert).
