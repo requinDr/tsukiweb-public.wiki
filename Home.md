@@ -5,7 +5,7 @@ We are testing unreleased changes at https://tsukidev.holofield.fr.
 Check the sidebar for links to useful resources.
 
 
-## future versions
+## Future Versions
 - [ ] Full keyboard navigation (WIP)
 - [ ] Gamepad navigation
 - [ ] Eroskip
