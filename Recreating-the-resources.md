@@ -42,7 +42,7 @@ The full translations are in this repository, to generate the scene files you ju
 ## Images
 
 > [!NOTE]
-> At the moment we have every images in .webp and .avif. If you plan on playing with an up to date browser, you can skip generating the .webp.
+> At the moment we have every images in `.webp` and `.avif`. If you plan on playing with an up-to-date browser, you can skip generating the .webp.
 
 
 ### Folders `static/<language>/images`, `images_thumb` 
