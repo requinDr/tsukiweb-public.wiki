@@ -1,7 +1,7 @@
 As we like the project and don't want it to end sooner than needed, we aren't sharing the original resources.
-But some might be interested in reproducing every files or know what settings were used.
+Some people might be interested in reproducing every file or know what settings were used, so this documents that process.
 
-Global structure
+Global structure:
 ```
 public/static
 ├─ jp
@@ -21,17 +21,22 @@ public/static
 ├─ en-mm
 ├─ ...
 ```
-- Every translation work with a system of fallback. The origin for all is the `jp` folder. What does not need to be modified for a language (e.g., sounds and images) will use the fallback language files, defaulting to the Japanese ones. More info [here](https://github.com/requinDr/tsukiweb-public/wiki/Adding-a-translation).
+Every translation works with a system of fallback. The origin for all translations is the `jp` folder. What does not need to be modified for a language (e.g., sounds and images) will use the fallback language files, defaulting to the Japanese ones.
+
+More info on adding a new translation can be found [here](https://github.com/requinDr/tsukiweb-public/wiki/Adding-a-translation).
+
 
 ## Prerequisites
-- Get a copy of the original game and extract `arc.sar`. Extract it by executing `node index.js` inside [tools/extract-sar](https://github.com/requinDr/tsukiweb-public/tree/main/tools)
-- All languages except Japanese are in this repository. If you plan on playing in Japanese you will need to extract `nscript.dat`, convert it to UTF-8, and rename it to `fullscript_jp.txt`.  
+- Get a copy of the original game and extract `arc.sar`
+  - You can extract it by executing `node index.js` inside [tools/extract-sar](https://github.com/requinDr/tsukiweb-public/tree/main/tools/extract-sar)
+  - All languages except Japanese are in this repository. If you plan on playing in Japanese you will need to extract `nscript.dat`, convert it to UTF-8, and rename it to `fullscript_jp.txt`
 - Execute `npm install` at the project root
-- By default a proxy fetch the assets from the server so everyone don't have to bother setting everything up. Once you have generated your local assets, open `vite.config.ts` and comment out `proxy`.
+- By default a proxy fetches the assets from the server so that everyone don't have to bother setting everything up. To disable the proxy and use your local assets, open `vite.config.ts` and comment out `proxy`
+
 
 ## Scenes
 ### Folder `static/<language>/scenes` 
-The full translations are in this repository, to generate the scenes files you just need to go to [tools/convert-scripts](https://github.com/requinDr/tsukiweb-public/blob/main/tools/convert-scripts) and execute `node index.js`. Il will create and place every scenes in their respective folder.
+The full translations are in this repository, to generate the scene files you just need to go to [tools/convert-scripts](https://github.com/requinDr/tsukiweb-public/blob/main/tools/convert-scripts) and execute `node index.js`. Il will create and place every scene in their respective folder.
 
 
 ## Images
@@ -39,37 +44,41 @@ The full translations are in this repository, to generate the scenes files you j
 > [!NOTE]
 > At the moment we have every images in .webp and .avif. If you plan on playing with an up to date browser, you can skip generating the .webp.
 
+
 ### Folders `static/<language>/images`, `images_thumb` 
 1) Make the sprites transparent  
-Move the `tachi` folder images from the original game to [tools/transform-sprites/input](https://github.com/requinDr/tsukiweb-public/blob/main/tools/transform-sprites) and execute `node index.js`.  
-The result in the `output` folder is what we'll use as the `tachi` folder in the next steps.
+   - Move the `tachi` folder images from the original game to [tools/transform-sprites/input](https://github.com/requinDr/tsukiweb-public/blob/main/tools/transform-sprites)
+   - Execute `node index.js`
+   - The result in the `output` folder is what we'll use as the `tachi` folder in the next steps.
 
 2) Place the 3 folders from the original game, `bg`, `event` and `tachi`, inside [tools/convert-images/input](https://github.com/requinDr/tsukiweb-public/blob/main/tools/convert-images)
 
 3) Generate the upscaled images  
-To upscale we use [waifu2x](https://github.com/lltcggie/waifu2x-caffe/releases). Execute:
-```
-waifu2x-caffe-cui.exe -i "tools/convert-images/input" -o "tools/convert-images/input_x2" -m noise_scale -n 0 -s 2 -b 8 -p cudnn -model_dir models-cunet
-```
+   - To upscale we use [waifu2x](https://github.com/lltcggie/waifu2x-caffe/releases)
+   ```
+   waifu2x-caffe-cui.exe -i "tools/convert-images/input" -o "tools/convert-images/input_x2" -m noise_scale -n 0 -s 2 -b 8 -p cudnn -model_dir models-cunet
+   ```
 
 4) Execute `node index.js` in [tools/convert-images](https://github.com/requinDr/tsukiweb-public/blob/main/tools/convert-images)
 
 5) Move the 3 generated folders inside `output` to `public/static/jp`
 
+
 ### Folder `static/<language>/flowchart-spritesheet`
 Execute `node index.js` in [tools/generate-thumbnails](https://github.com/requinDr/tsukiweb-public/blob/main/tools/generate-thumbnails). It will create all thumbnails in the correct folders.
+
 
 ## Audio
 ### Folders `static/<language>/CD_everafter`, `CD_original`, `CD_tsukibako`
 > [!TIP]
-> We recommend getting the .flac version of the tracks for better quality. They are in the audio CD you may have bought. If you aren't sure you have the right files you can [listen to them](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction)
+> We recommend getting the .flac version of the tracks for better quality. They are in the audio CD you may have bought. If you aren't sure you have the right files you can [listen to them](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction).
 
-We need to convert the audio files to .opus. At the moment it seems to be the best audio format for the web.  
-Thanks to Safari that doesn't support playing opus files directly, we also need to put the opus files in a .webm container.
+We need to convert the audio files to `.opus`. At the moment it seems to be the best audio format for the web.  
+However, we also have to put the `.opus` files in a `.webm` container due to Safari not supporting playing `.opus` files directly.
 
-To do that we use [ffmpeg](https://www.ffmpeg.org/download.html) 7.0.2 (but any newer version should work the same). 
+To do that we use [FFmpeg](https://www.ffmpeg.org/download.html) 7.0.2 (but any newer version should work the same). 
 
-Here is a .bat script to convert all files in one go.
+Here is a `.bat` script to convert all files in one go:
 ```bat
 @echo off
 setlocal enabledelayedexpansion
@@ -85,10 +94,10 @@ pause
 ```
 The output should be `track01.webm`, `track02.webm`...
 
+
 ### Folder `static/<language>/wave`
-They are the sound effects. Once extracted from your game, we will use ffmpeg again to get them in opus inside a webm container.  
-You can reuse the bat script above.
+These folders contain the sound effects. Once extracted from your game, we will use FFmpeg again to convert them to `.opus` files inside of a `.webm` container. You can reuse the `.bat` script above.
 
 
 ### Folder `static/<language>/wave-pd`
-Sound effects for Plus-Disc, work the same as /wave.
+These folders contain the sound effects for Plus-Disc, and they work exactly the same as the sound effects in /wave.
