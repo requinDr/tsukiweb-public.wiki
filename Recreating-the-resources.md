@@ -1,5 +1,5 @@
 As we like the project and don't want it to end sooner than needed, we aren't sharing the original resources.
-Some people might be interested in reproducing every file or know what settings were used, so this documents that process.
+Some people might be interested in reproducing every file or knowing what settings were used, so this documents that process.
 
 Global structure:
 ```
