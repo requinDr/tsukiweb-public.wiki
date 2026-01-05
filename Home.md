@@ -13,5 +13,5 @@ Check the sidebar for links to useful resources.
 Accessibility related features
 - [ ] Font choice
 
-Migt do
+Might do
 - [ ] PWA prompt to load the `.thweb` or `.thfull` selected by the user outside of the PWA
