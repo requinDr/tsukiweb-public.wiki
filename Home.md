@@ -6,12 +6,8 @@ Check the sidebar for links to useful resources.
 
 
 ## Future Versions
-- [ ] Full keyboard navigation (WIP)
 - [ ] Gamepad navigation
 - [ ] Eroskip
 
 Accessibility related features
 - [ ] Font choice
-
-Might do
-- [ ] PWA prompt to load the `.thweb` or `.thfull` selected by the user outside of the PWA
