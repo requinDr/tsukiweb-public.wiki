@@ -7,7 +7,3 @@ Check the sidebar for links to useful resources.
 
 ## Future Versions
 - [ ] Gamepad navigation
-- [ ] Eroskip
-
-Accessibility related features
-- [ ] Font choice
