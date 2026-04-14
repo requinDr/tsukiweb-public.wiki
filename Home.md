@@ -23,3 +23,9 @@ Affected scenes:
   - s203 - replaced by s48
   - s342 - replaced by s341
   - s503 - replaced by s52
+
+> How does the the H content skip works?
+
+For a long time this was the most asked for feature. However as no official all age version exists, we chose against editing the translations, it wouldn't feel right. We chose instead to mark sensitive parts to skip.  
+The difficulty is balancing it right, we don't want the reader to lose context by a sudden skip.  
+Each language was mapped manually, because each translation changed a little the number of pages in a scene compared to the original scripts.
