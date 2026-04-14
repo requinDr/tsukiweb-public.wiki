@@ -6,8 +6,13 @@ Check the sidebar for links to useful resources.
 
 
 ## Future Versions
+Will do
 - [ ] Gamepad navigation
 - [ ] Fix one Neko arc transition not properly playing on a Ciel lesson
+
+Want to do
+- [ ] Help to navigate the flowchart by displaying options/flags
+- [ ] Keep the main CGs in 4:3 for every ratio setting
 
 
 ## FAQ
@@ -29,4 +34,10 @@ Affected scenes:
 
 For a long time this was the most asked for feature. However as no official all age version exists, we chose against editing the translations, it wouldn't feel right. Also not feasible when we support multiple languages. We chose instead to mark sensitive parts to skip.  
 Each language was mapped manually, because each translation changed a little the number of pages in a scene compared to the original scripts.  
+
 We couldn't skip all H images, because some are tied to important context clues, so few will be displayed for one or two pages of text. That's why the Blur option is enabled by default when you enable H skip.
+
+
+> KT?
+
+Yes.
