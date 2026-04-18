@@ -28,6 +28,8 @@ Affected scenes:
   - s203 - replaced by s48
   - s342 - replaced by s341
   - s503 - replaced by s52
+  - s538 - replaced by s537
+  - s542 - replaced by s539
 
 
 > How does the the H content skip works?
