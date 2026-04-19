@@ -61,7 +61,7 @@ The full translations are in this repository, to generate the scene files you ju
 
 4) Execute `node index.js` in [tools/convert-images](https://github.com/requinDr/tsukiweb-public/blob/main/tools/convert-images)
 
-5) Move the 3 generated folders inside `output` to `public/static/jp`
+5) Generated files have been automatically moved to the destination folders in `public/static/jp`
 
 
 ### Folder `static/<language>/flowchart-spritesheet`
