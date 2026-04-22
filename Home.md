@@ -20,7 +20,6 @@ Want to do
 
 We removed duplicated scenes to make the flowchart more straightforward and faster to load. It also enable the skip prompt to work accross different scenes number with the same content. Flags still work as intended. 
 Affected scenes:
-  - s46 - replaced by s47
   - s37 - replaced by s201
   - s58 - replaced by s59
   - s60 - replaced by s62
