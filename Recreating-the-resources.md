@@ -14,7 +14,9 @@ public/static
 │  │  ├─ event
 │  │  ├─ tachi
 │  ├─ images_thumb
-│  │  ├─ ...
+│  │  ├─ bg
+│  │  ├─ event
+│  │  ├─ tachi
 │  ├─ scenes
 │  ├─ wave
 │  ├─ wave-pd
@@ -35,23 +37,23 @@ More info on adding a new translation can be found [here](https://github.com/req
 
 
 ## Scenes
-### Folder `static/<language>/scenes` 
+### `static/<language>/scenes` 
 The full translations are in this repository, to generate the scene files you just need to go to [tools/convert-scripts](https://github.com/requinDr/tsukiweb-public/blob/main/tools/convert-scripts) and execute `node index.js`. Il will create and place every scene in their respective folder.
 
 
 ## Images
 
 > [!NOTE]
-> At the moment we have every images in `.webp` and `.avif`. If you plan on playing with an up-to-date browser, you can skip generating the .webp.
+> At the moment the website has every images in `.avif` and an available fallback to `.webp`. However, in our testing for these particular images, `.avif` looks better and produce smaller files. Most of the tools here don't generate `.webp` at all.
 
 
-### Folders `static/<language>/images`, `images_thumb` 
+### `static/jp/images`, `static/jp/images_thumb` 
 1) Make the sprites transparent  
-   - Move the `tachi` folder images from the original game to [tools/transform-sprites/input](https://github.com/requinDr/tsukiweb-public/blob/main/tools/transform-sprites)
+   - Move the `tachi` folder images from the original game to [tools/transform-sprites/tachi](https://github.com/requinDr/tsukiweb-public/blob/main/tools/transform-sprites)
    - Execute `node index.js`
-   - The result in the `output` folder is what we'll use as the `tachi` folder in the next steps.
+   - This applies transparency to every images inside the `tachi` folder. Take this transformed folder to the next step.
 
-2) Place the 3 folders from the original game, `bg`, `event` and `tachi`, inside [tools/convert-images/input](https://github.com/requinDr/tsukiweb-public/blob/main/tools/convert-images)
+2) Place the 2 folders from the original game, `bg` and `event`, as well as the `tachi` folder from Step 1, inside [tools/convert-images/input](https://github.com/requinDr/tsukiweb-public/blob/main/tools/convert-images)
 
 3) Generate the upscaled images  
    - To upscale we use [waifu2x](https://github.com/lltcggie/waifu2x-caffe/releases)
@@ -64,12 +66,12 @@ The full translations are in this repository, to generate the scene files you ju
 5) Generated files have been automatically moved to the destination folders in `public/static/jp`
 
 
-### Folder `static/<language>/flowchart-spritesheet`
+### `static/jp/flowchart-spritesheet`
 Execute `node index.js` in [tools/generate-thumbnails](https://github.com/requinDr/tsukiweb-public/blob/main/tools/generate-thumbnails). It will create all thumbnails in the correct folders.
 
 
 ## Audio
-### Folders `static/<language>/CD_everafter`, `CD_original`, `CD_tsukibako`
+### `static/jp/CD_everafter`, `static/jp/CD_original`, `static/jp/CD_tsukibako`
 > [!TIP]
 > We recommend getting the .flac version of the tracks for better quality. They are in the audio CD you may have bought. If you aren't sure you have the right files you can [listen to them](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction).
 
@@ -95,9 +97,9 @@ pause
 The output should be `track01.webm`, `track02.webm`...
 
 
-### Folder `static/<language>/wave`
+### `static/<language>/wave`
 These folders contain the sound effects. Once extracted from your game, we will use FFmpeg again to convert them to `.opus` files inside of a `.webm` container. You can reuse the `.bat` script above.
 
 
-### Folder `static/<language>/wave-pd`
+### `static/<language>/wave-pd`
 These folders contain the sound effects for Plus-Disc, and they work exactly the same as the sound effects in /wave.
