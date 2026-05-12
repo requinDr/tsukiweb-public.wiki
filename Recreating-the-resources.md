@@ -71,14 +71,14 @@ Execute `node index.js` in [tools/generate-thumbnails](https://github.com/requin
 
 
 ## Audio
+We convert the audio files to `.opus`. At the moment it seems to be the best audio format for the web.  
+To improve compatibility with some Safari versions, we have to put the `.opus` files in a `.webm` container.
+
+To do that we use [FFmpeg](https://www.ffmpeg.org/download.html) 7.0.2 (but any newer version should work the same). 
+
 ### `static/jp/CD_everafter`, `static/jp/CD_original`, `static/jp/CD_tsukibako`
 > [!TIP]
 > We recommend getting the .flac version of the tracks for better quality. They are in the audio CD you may have bought. If you aren't sure you have the right files you can [listen to them](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction).
-
-We need to convert the audio files to `.opus`. At the moment it seems to be the best audio format for the web.  
-However, we also have to put the `.opus` files in a `.webm` container due to Safari not supporting playing `.opus` files directly.
-
-To do that we use [FFmpeg](https://www.ffmpeg.org/download.html) 7.0.2 (but any newer version should work the same). 
 
 Here is a `.bat` script to convert all files in one go:
 ```bat
@@ -94,11 +94,11 @@ for %%f in (*.flac *.ogg *.wav) do (
 endlocal
 pause
 ```
-The output should be `track01.webm`, `track02.webm`...
+The output should be `track01.webm`, `track02.webm` ..., `track10.webm`
 
 
 ### `static/<language>/wave`
-These folders contain the sound effects. Once extracted from your game, we will use FFmpeg again to convert them to `.opus` files inside of a `.webm` container. You can reuse the `.bat` script above.
+These folders contain the sound effects. Once extracted from your game (it's the `wave` folder), we use FFmpeg again to convert them. You can reuse the `.bat` script above.
 
 
 ### `static/<language>/wave-pd`
