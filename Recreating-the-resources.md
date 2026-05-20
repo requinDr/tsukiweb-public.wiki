@@ -8,7 +8,6 @@ public/static
 │  ├─ CD_everafter
 │  ├─ CD_original
 │  ├─ CD_tsukibako
-│  ├─ flowchart-spritesheet
 │  ├─ images
 │  │  ├─ bg
 │  │  ├─ event
@@ -19,7 +18,7 @@ public/static
 │  │  ├─ tachi
 │  ├─ scenes
 │  ├─ wave
-│  ├─ wave-pd
+│  ├─ wave_pd
 ├─ en-mm
 ├─ ...
 ```
@@ -101,5 +100,5 @@ The output should be `track01.webm`, `track02.webm` ..., `track10.webm`
 These folders contain the sound effects. Once extracted from your game (it's the `wave` folder), we use FFmpeg again to convert them. You can reuse the `.bat` script above.
 
 
-### `static/<language>/wave-pd`
+### `static/<language>/wave_pd`
 These folders contain the sound effects for Plus-Disc, and they work exactly the same as the sound effects in /wave.
