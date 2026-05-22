@@ -31,6 +31,7 @@ More info on adding a new translation can be found [here](https://github.com/req
 - Get a copy of the original game and extract `arc.sar`
   - You can extract it by executing `node index.js` inside [tools/extract-sar](https://github.com/requinDr/tsukiweb-public/tree/main/tools/extract-sar)
   - All languages except Japanese are in this repository. If you plan on playing in Japanese you will need to extract `nscript.dat`, convert it to UTF-8, and rename it to `fullscript_jp.txt`
+- Node `22.18+`
 - Execute `npm install` at the project root
 - By default a proxy fetches the assets from the server so that everyone don't have to bother setting everything up. To disable the proxy and use your local assets, open `vite.config.ts` and comment out `proxy`
 
@@ -49,7 +50,7 @@ The full translations are in this repository, to generate the scene files you ju
 ### `static/jp/images`, `static/jp/images_thumb` 
 1) Make the sprites transparent  
    - Move the `tachi` folder images from the original game to [tools/transform-sprites/tachi](https://github.com/requinDr/tsukiweb-public/blob/main/tools/transform-sprites)
-   - Execute `node index.js`
+   - Execute `node index.ts`
    - This applies transparency to every images inside the `tachi` folder. Take this transformed folder to the next step.
 
 2) Place the 2 folders from the original game, `bg` and `event`, as well as the `tachi` folder from Step 1, inside [tools/convert-images/input](https://github.com/requinDr/tsukiweb-public/blob/main/tools/convert-images)
@@ -60,13 +61,13 @@ The full translations are in this repository, to generate the scene files you ju
    waifu2x-caffe-cui.exe -i "tools/convert-images/input" -o "tools/convert-images/input_x2" -m noise_scale -n 0 -s 2 -b 8 -p cudnn -model_dir models-cunet
    ```
 
-4) Execute `node index.js` in [tools/convert-images](https://github.com/requinDr/tsukiweb-public/blob/main/tools/convert-images)
+4) Execute `node index.ts` in [tools/convert-images](https://github.com/requinDr/tsukiweb-public/blob/main/tools/convert-images)
 
 5) Generated files have been automatically moved to the destination folders in `public/static/jp`
 
 
-### `static/jp/flowchart-spritesheet`
-Execute `node index.js` in [tools/generate-thumbnails](https://github.com/requinDr/tsukiweb-public/blob/main/tools/generate-thumbnails). It will create all thumbnails in the correct folders.
+### `static/res/flowchart-spritesheets`
+Execute `node index.ts` in [tools/generate-thumbnails](https://github.com/requinDr/tsukiweb-public/blob/main/tools/generate-thumbnails). It will create all thumbnails in the correct folders.
 
 
 ## Audio
