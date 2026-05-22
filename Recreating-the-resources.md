@@ -66,7 +66,7 @@ The full translations are in this repository, to generate the scene files you ju
 5) Generated files have been automatically moved to the destination folders in `public/static/jp`
 
 
-### `static/res/flowchart-spritesheets`
+### `res/flowchart-spritesheets`
 Execute `node index.ts` in [tools/generate-thumbnails](https://github.com/requinDr/tsukiweb-public/blob/main/tools/generate-thumbnails). It will create all thumbnails in the correct folders.
 
 
