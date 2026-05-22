@@ -30,7 +30,7 @@ More info on adding a new translation can be found [here](https://github.com/req
 ## Prerequisites
 - Get a copy of the original game and extract `arc.sar`
   - You can extract it by executing `node index.ts` inside [tools/extract-sar](https://github.com/requinDr/tsukiweb-public/tree/main/tools/extract-sar)
-  - All languages except Japanese are in this repository. If you plan on playing in Japanese you will need to extract `nscript.dat`, convert it to UTF-8, and rename it to `fullscript_jp.txt`
+  - All languages except Japanese are in this repository. If you plan on playing in Japanese, place `nscript.dat` in [tools/extract-dat](https://github.com/requinDr/tsukiweb-public/tree/main/tools/extract-sar) and execute `node index.ts`
 - Node `22.18+`
 - Execute `npm install` at the project root
 - By default a proxy fetches the assets from the server so that everyone don't have to bother setting everything up. To disable the proxy and use your local assets, open `vite.config.ts` and comment out `proxy`
