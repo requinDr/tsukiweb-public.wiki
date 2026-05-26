@@ -7,11 +7,9 @@ Check the sidebar for links to useful resources.
 
 ## Future Versions
 Will do
-- [ ] Gamepad navigation
 - [ ] Fix one Neko arc transition not properly playing on a Ciel lesson
 
 Want to do
-- [ ] Help to navigate the flowchart by displaying options/flags
 - [ ] Keep the main CGs in 4:3 for every ratio setting
 
 
