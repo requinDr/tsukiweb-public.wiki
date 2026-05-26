@@ -36,7 +36,7 @@ More info on adding a new translation can be found [here](https://github.com/req
   - Then extract it somewhere
 - Download and install [FFmpeg](https://www.ffmpeg.org/download.html) 7.0.2+
 - Create a folder inside `/tools` for each CD you want to use (possible folders are `CD_original`, `CD_everafter`, `CD_tsukibako`) and place the tracks (1 to 10) inside
-  - We recommend getting the .flac version of the tracks for better quality. You get them from your audio CD. If you aren't sure you have the right files you can [listen to them](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction)
+  - We recommend getting the tracks from your audio CDs in `.flac` for better quality. You can [listen to the expected result](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction)
 
 ## All-in-one installer
 1) Place `arc.sar` from the original game in `/tools`
