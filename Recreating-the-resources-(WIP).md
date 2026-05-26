@@ -34,7 +34,7 @@ More info on adding a new translation can be found [here](https://github.com/req
 - Execute `npm install` at the project root
 - Download [waifu2x](https://github.com/lltcggie/waifu2x-caffe/releases/tag/1.2.0.4) 1.2.0.4
 - Download and install [FFmpeg](https://www.ffmpeg.org/download.html) 7.0.2 (but any newer version should work the same)
-- By default a proxy fetches the assets from the server so that everyone don't have to bother setting everything up. To disable the proxy and use your local assets, open `vite.config.ts` and comment out `proxy`
+- `
 - Create a folder inside `/tools` for each CD you want to use (`CD_original`, `CD_everafter`, `CD_tsukibako`) and place the tracks (1 to 10) inside
   - We recommend getting the .flac version of the tracks for better quality. You get them from the audio CD you may have bought. If you aren't sure you have the right files you can [listen to them](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction).
 
@@ -42,4 +42,7 @@ More info on adding a new translation can be found [here](https://github.com/req
 1) Place `arc.sar` from the original game in `/tools`
 2) Open `tools/my-config.ts` and edit the path to your `WAIFU2X` executable
 3) Run `node make-assets.ts` in `/tools`
-4) Do the steps displayed in order
+4) Run the displayed steps in order. Once done they should all display a checkmark, meaning you have all resources properly generated and in place
+
+> [!WARNING]
+> By default a proxy fetches the assets from the server instead of your computer. To disable the proxy and use your local assets, open [vite.config.ts](https://github.com/requinDr/tsukiweb-public/blob/main/vite.config.ts) and comment out proxy
