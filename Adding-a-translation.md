@@ -5,7 +5,7 @@
 - Assets aren't provided on this repo, only json files
 
 > [!NOTE]
-> You made a translation and wan't to make it available but don't know how? Please get in touch
+> You made a translation and wan't to make it available but don't know how? Please open an [issue](https://github.com/requinDr/tsukiweb-public/issues)
 
 ## How to add a translation
 Here is the general structure of a translation folder:  
