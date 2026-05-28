@@ -9,6 +9,7 @@ Some people might be interested in reproducing every file or knowing what settin
   - Then execute `npm install` at the project root
 - Download [waifu2x](https://github.com/lltcggie/waifu2x-caffe/releases/tag/1.2.0.4) 1.2.0.4
   - Then extract it somewhere
+  - See here if you use an AMD card https://github.com/requinDr/tsukiweb-public/issues/116#issuecomment-4563704577
 - Download and install [FFmpeg](https://www.ffmpeg.org/download.html) 7.0.2+
 - Create a folder inside `/tools` for each CD you want to use (possible folders are `CD_original`, `CD_everafter`, `CD_tsukibako`) and place the tracks (1 to 10) inside
   - We recommend getting the tracks from your audio CDs in `.flac` for better quality. You can [listen to the expected result](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction)
