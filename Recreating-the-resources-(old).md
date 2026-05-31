@@ -29,8 +29,8 @@ More info on adding a new translation can be found [here](https://github.com/req
 
 ## Prerequisites
 - Get a copy of the original game and extract `arc.sar`
-  - You can extract it by executing `node index.ts` inside [tools/extract-sar](https://github.com/requinDr/tsukiweb-public/tree/main/tools/extract-sar)
-  - All languages except Japanese are in this repository. If you plan on playing in Japanese, place `nscript.dat` in [tools/extract-dat](https://github.com/requinDr/tsukiweb-public/tree/main/tools/extract-sar) and execute `node index.ts`
+  - You can extract it by executing `node index.ts` inside [tools/helpers/extract-sar](https://github.com/requinDr/tsukiweb-public/tree/main/tools/helpers/extract-sar)
+  - All languages except Japanese are in this repository. If you plan on playing in Japanese, place `nscript.dat` in [tools/helpers/extract-dat](https://github.com/requinDr/tsukiweb-public/tree/main/tools/helpers/extract-sar) and execute `node index.ts`
 - Node `22.18+`
 - Execute `npm install` at the project root
 - By default a proxy fetches the assets from the server so that everyone don't have to bother setting everything up. To disable the proxy and use your local assets, open `vite.config.ts` and comment out `proxy`
@@ -38,7 +38,7 @@ More info on adding a new translation can be found [here](https://github.com/req
 
 ## Scenes
 ### `static/<language>/scenes` 
-The full translations are in this repository, to generate the scene files you just need to go to [tools/convert-scripts](https://github.com/requinDr/tsukiweb-public/blob/main/tools/convert-scripts) and execute `node index.js`. Il will create and place every scene in their respective folder.
+The full translations are in this repository, to generate the scene files you just need to go to [tools/helpers/convert-scripts](https://github.com/requinDr/tsukiweb-public/blob/main/tools/helpers/convert-scripts) and execute `node index.js`. Il will create and place every scene in their respective folder.
 
 
 ## Images
@@ -49,11 +49,11 @@ The full translations are in this repository, to generate the scene files you ju
 
 ### `static/jp/images`, `static/jp/images_thumb` 
 1) Make the sprites transparent  
-   - Move the `tachi` folder images from the original game to [tools/transform-sprites/tachi](https://github.com/requinDr/tsukiweb-public/blob/main/tools/transform-sprites)
+   - Move the `tachi` folder images from the original game to [tools/helpers/transform-sprites/tachi](https://github.com/requinDr/tsukiweb-public/blob/main/tools/helpers/transform-sprites)
    - Execute `node index.ts`
    - This applies transparency to every images inside the `tachi` folder. Take this transformed folder to the next step.
 
-2) Place the 2 folders from the original game, `bg` and `event`, as well as the `tachi` folder from Step 1, inside [tools/convert-images/input](https://github.com/requinDr/tsukiweb-public/blob/main/tools/convert-images)
+2) Place the 2 folders from the original game, `bg` and `event`, as well as the `tachi` folder from Step 1, inside [tools/helpers/convert-images/input](https://github.com/requinDr/tsukiweb-public/blob/main/tools/helpers/convert-images)
 
 3) Generate the upscaled images  
    - To upscale we use [waifu2x](https://github.com/lltcggie/waifu2x-caffe/releases)
@@ -61,13 +61,13 @@ The full translations are in this repository, to generate the scene files you ju
    waifu2x-caffe-cui.exe -i "tools/convert-images/input" -o "tools/convert-images/input_x2" -m noise_scale -n 0 -s 2 -b 8 -p cudnn -model_dir models-cunet
    ```
 
-4) Execute `node index.ts` in [tools/convert-images](https://github.com/requinDr/tsukiweb-public/blob/main/tools/convert-images)
+4) Execute `node index.ts` in [tools/helpers/convert-images](https://github.com/requinDr/tsukiweb-public/blob/main/tools/helpers/convert-images)
 
 5) Generated files have been automatically moved to the destination folders in `public/static/jp`
 
 
 ### `res/flowchart-spritesheets`
-Execute `node index.ts` in [tools/generate-thumbnails](https://github.com/requinDr/tsukiweb-public/blob/main/tools/generate-thumbnails). It will create all thumbnails in the correct folders.
+Execute `node index.ts` in [tools/helpers/generate-thumbnails](https://github.com/requinDr/tsukiweb-public/blob/main/tools/helpers/generate-thumbnails). It will create all thumbnails in the correct folders.
 
 
 ## Audio
