@@ -14,7 +14,7 @@ Some people might be interested in reproducing every file or knowing what settin
 - Create a folder inside `/tools` for each CD you want to use (possible folders are `CD_original`, `CD_everafter`, `CD_tsukibako`) and place the tracks (1 to 10) inside
   - We recommend getting the tracks from your audio CDs in `.flac` for better quality. You can [listen to the expected result](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction)
 
-## All-in-one installer
+## Assets maker
 1) Place `arc.sar` from the original game in `/tools`
 2) Open `tools/my-config.ts` and edit the path to your `WAIFU2X` executable
 3) Run `node make-assets.ts` in `/tools`
