@@ -1,10 +1,10 @@
 As we like the project and don't want it to end sooner than needed, we aren't sharing the original resources.
-Some people might be interested in reproducing every file or knowing what settings were used, so this documents that process.
+Some people might be interested in reproducing every file or knowing what settings were used, so this document that process.
 
 
 ## Prerequisites
 - Get a copy of the original game
-  - All languages except Japanese are in this repository. If you plan on playing in Japanese, make sure you have a Japanese copy and place `nscript.dat` in [tools/helpers/extract-dat](https://github.com/requinDr/tsukiweb-public/tree/main/tools/helpers/extract-sar) and execute `node index.ts`
+  - All languages except Japanese are included this repository. If you plan on playing in Japanese, make sure you have a Japanese copy and place `nscript.dat` in [tools/helpers/extract-dat](https://github.com/requinDr/tsukiweb-public/tree/main/tools/helpers/extract-dat) and execute `node index.ts`
 - Download and install [Node.js 22.18+](https://nodejs.org/en/download)
   - Then execute `npm install` at the project root
 - Download [waifu2x 1.2.0.4](https://github.com/lltcggie/waifu2x-caffe/releases/tag/1.2.0.4)
@@ -17,13 +17,13 @@ Some people might be interested in reproducing every file or knowing what settin
 1) Place `arc.sar` from the original game in `/tools`
 2) Open `tools/my-config.ts` and edit the path to your `WAIFU2X` executable
 3) Run `node make-assets.ts` in `/tools`
-4) Place your CD(s) files 1 to 10 inside the newly created `CD_original`, `CD_everafter`, `CD_tsukibako` in `/tools`
-   - The files name and format doesn't matter as long as the files contain their number in the name.
+4) Place your CD files 1 to 10 inside the newly created folders `CD_original`, `CD_everafter`, `CD_tsukibako` in `/tools`
+   - The file names and formats don't matter as long as each file contains its number in its name.
    - You don't need to fill all three folders if you only want one version
    - We recommend getting the tracks from your audio CDs in `.flac` for better quality. You can [listen to the expected result](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction)
 4) Run the displayed steps in order
-   - Some steps can take time to be processed. Expect around 20min total
-   - Once done they should all display a checkmark, meaning you have all resources properly generated and in place
+   - Some steps can take time to process. Expect around 20min total
+   - Once done, they should all display a checkmark, meaning you have all resources properly generated and in place
 
 > [!WARNING]
 > By default a proxy fetches the assets from the server instead of your computer. To disable the proxy and use your local assets, open [vite.config.ts](https://github.com/requinDr/tsukiweb-public/blob/main/vite.config.ts) and comment out proxy
@@ -50,6 +50,6 @@ public/static
 ├─ en-mm
 ├─ ...
 ```
-Every translation works with a system of fallback. The origin for all translations is the `jp` folder. What does not need to be modified for a language (e.g., sounds and images) will use the fallback language files, defaulting to the Japanese ones.
+Every translation uses a fallback system. The base folder for all translations is the `jp` folder.
 
 More info on adding a new translation can be found [here](https://github.com/requinDr/tsukiweb-public/wiki/Adding-a-translation).
