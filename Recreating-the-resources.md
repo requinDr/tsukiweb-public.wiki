@@ -11,13 +11,16 @@ Some people might be interested in reproducing every file or knowing what settin
   - Then extract it somewhere
   - See [this issue](https://github.com/requinDr/tsukiweb-public/issues/116#issuecomment-4563704577) if you use AMD
 - Download and install [FFmpeg 7.0.2+](https://www.ffmpeg.org/download.html)
-- Create a folder inside `/tools` for each CD you want to use (possible folders are `CD_original`, `CD_everafter`, `CD_tsukibako`) and place the tracks (1 to 10) inside
-  - We recommend getting the tracks from your audio CDs in `.flac` for better quality. You can [listen to the expected result](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction)
+
 
 ## Assets maker
 1) Place `arc.sar` from the original game in `/tools`
 2) Open `tools/my-config.ts` and edit the path to your `WAIFU2X` executable
 3) Run `node make-assets.ts` in `/tools`
+4) Place your CD(s) files 1 to 10 inside the newly created `CD_original`, `CD_everafter`, `CD_tsukibako` inside `/tools`
+   - The files name and format doesn't matter as long as the files contain their number in the name.
+   - You don't need to fill all three folders if you only want one version
+   - We recommend getting the tracks from your audio CDs in `.flac` for better quality. You can [listen to the expected result](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction)
 4) Run the displayed steps in order
    - Some steps can take time to be processed. Expect around 20min total
    - Once done they should all display a checkmark, meaning you have all resources properly generated and in place
