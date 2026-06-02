@@ -5,9 +5,9 @@ Some people might be interested in reproducing every file or knowing what settin
 ## Prerequisites
 - Get a copy of the original game
   - All languages except Japanese are in this repository. If you plan on playing in Japanese, make sure you have a Japanese copy and place `nscript.dat` in [tools/helpers/extract-dat](https://github.com/requinDr/tsukiweb-public/tree/main/tools/helpers/extract-sar) and execute `node index.ts`
-- Download and install [Node.js 22.18+](https://nodejs.org/en/download) 22.18+
+- Download and install [Node.js 22.18+](https://nodejs.org/en/download)
   - Then execute `npm install` at the project root
-- Download [waifu2x 1.2.0.4](https://github.com/lltcggie/waifu2x-caffe/releases/tag/1.2.0.4) 1.2.0.4
+- Download [waifu2x 1.2.0.4](https://github.com/lltcggie/waifu2x-caffe/releases/tag/1.2.0.4)
   - Then extract it somewhere
   - See [this issue](https://github.com/requinDr/tsukiweb-public/issues/116#issuecomment-4563704577) if you use AMD
 - Download and install [FFmpeg 7.0.2+](https://www.ffmpeg.org/download.html)
