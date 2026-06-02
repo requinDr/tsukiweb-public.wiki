@@ -3,8 +3,8 @@ Some people might be interested in reproducing every file or knowing what settin
 
 
 ## Prerequisites
-- Get a copy of the original game
-  - All languages except Japanese are included this repository. If you plan on playing in Japanese, make sure you have a Japanese copy and place `nscript.dat` in [tools/helpers/extract-dat](https://github.com/requinDr/tsukiweb-public/tree/main/tools/helpers/extract-dat) and execute `node index.ts`
+- Get the original game
+  - All languages except Japanese are included in this repository. If you plan on playing in Japanese, make sure you have a Japanese copy and place `nscript.dat` in [tools/helpers/extract-dat](https://github.com/requinDr/tsukiweb-public/tree/main/tools/helpers/extract-dat) and execute `node index.ts`
 - Download and install [Node.js 22.18+](https://nodejs.org/en/download)
   - Then execute `npm install` at the project root
 - Download and extract [waifu2x 1.2.0.4](https://github.com/lltcggie/waifu2x-caffe/releases/tag/1.2.0.4)
