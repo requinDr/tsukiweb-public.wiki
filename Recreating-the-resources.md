@@ -45,7 +45,6 @@ public/static
 │  │  ├─ tachi
 │  ├─ scenes
 │  ├─ wave
-│  ├─ wave_pd
 ├─ en-mm
 ├─ ...
 ```
