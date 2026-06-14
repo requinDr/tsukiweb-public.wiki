@@ -5,10 +5,6 @@ We are testing unreleased changes at https://tsukidev.holofield.fr.
 Check the sidebar for links to useful resources.
 
 
-## Future Versions
-- [ ] Fix one Neko arc transition not properly playing on a Ciel lesson (s532)
-
-
 ## FAQ
 > There are fewer scenes on the Flowchart than on the Mirror Moon Flowchart  
 
