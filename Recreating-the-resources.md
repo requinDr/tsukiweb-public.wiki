@@ -22,7 +22,7 @@ Some people might be interested in reproducing every file or knowing what settin
    - You don't need to fill all three folders if you only want one version
    - We recommend getting the tracks from your audio CDs in `.flac` for better quality. You can [listen to the expected result](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction)
 4) Run the displayed steps in order
-   - Some steps can take time to process. Expect around 20min total
+   - Some steps can take time to process. Expect around 15min total
    - Once done, they should all display a checkmark, meaning you have all resources properly generated and in place
 
 > [!WARNING]
