@@ -8,7 +8,7 @@ This page is for the fandisc.
 
 ## Assets maker
 1) Place `data.xp3` from the original game in `/tools`
-2) Run `node make-assets-pd.ts` in `/tools`
+2) Run `node pd-make-assets.ts` in `/tools`
 3) Run the displayed steps in order
    - Some steps can take time to process.
    - Once done, they should all display a checkmark, meaning you have all resources properly generated and in place
