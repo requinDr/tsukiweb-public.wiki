@@ -23,7 +23,7 @@ Some people might be interested in reproducing every file or knowing what settin
    - We recommend getting the tracks from your audio CDs in `.flac` for better quality. You can [listen to the expected result](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction)
 4) Run the displayed steps in order
    - Some steps can take time to process. Expect around 15min total
-   - Once done, they should all display a checkmark, meaning you have all resources properly generated and in place
+   - Once done, they should all display Finished, meaning you have all resources properly generated and in place
 
 > [!WARNING]
 > By default a proxy fetches the assets from the server instead of your computer. To disable the proxy and use your local assets, open [vite.config.ts](https://github.com/requinDr/tsukiweb-public/blob/main/vite.config.ts) and comment out proxy
