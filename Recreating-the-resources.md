@@ -25,8 +25,6 @@ Some people might be interested in reproducing every file or knowing what settin
    - Some steps can take time to process. Expect around 15min total
    - Once done, they should all display Finished, meaning you have all resources properly generated and in place
 
-> [!WARNING]
-> By default a proxy fetches the assets from the server instead of your computer. To disable the proxy and use your local assets, run the game with `npm run local`
 
 ## Expected result
 Global structure:
