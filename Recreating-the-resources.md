@@ -26,7 +26,7 @@ Some people might be interested in reproducing every file or knowing what settin
    - Once done, they should all display Finished, meaning you have all resources properly generated and in place
 
 > [!WARNING]
-> By default a proxy fetches the assets from the server instead of your computer. To disable the proxy and use your local assets, open [vite.config.ts](https://github.com/requinDr/tsukiweb-public/blob/main/vite.config.ts) and comment out proxy
+> By default a proxy fetches the assets from the server instead of your computer. To disable the proxy and use your local assets, run the game with `npm run local`
 
 ## Expected result
 Global structure:
