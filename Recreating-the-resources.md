@@ -13,6 +13,7 @@ Some people might be interested in reproducing every file or knowing what settin
 
 
 ## Assets maker
+Expect around 15min total to run everything, depending on your PC.
 1) Place `arc.sar` from the original game in `/tools`
    - If you have a Japanese copy, also place `nscript.dat`
 2) Open `tools/my-config.ts` and edit the path to your `WAIFU2X` executable
@@ -22,8 +23,6 @@ Some people might be interested in reproducing every file or knowing what settin
    - You don't need to fill all three folders if you only want one version
    - We recommend getting the tracks from your audio CDs in `.flac` for better quality. You can [listen to the expected result](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction)
 4) Run the displayed steps in order
-   - Some steps can take time to process. Expect around 15min total
-   - Once done, they should all display Finished, meaning you have all resources properly generated and in place
 
 
 ## Expected result
