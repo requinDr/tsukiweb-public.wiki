@@ -13,16 +13,17 @@ Here is the general structure of a translation folder:
 .
 └── static/
     └── en-mm/
-        ├── game.json
-        ├── lang.json
-        ├── fullscript_en-mm.txt
         ├── images/
         │   └── tachi/
         │       └── osiete.webp
         └── scenes/
-            ├── s016.txt
-            ├── s017.txt
-            └── ...
+        │   ├── s016.txt
+        │   ├── s017.txt
+        │   └── ...
+        ├── sources/
+        │   └── fullscript_en-mm.txt
+        ├── game.json
+        ├── lang.json
 ```
 Required for a PR:  
 - `en-mm/`: folder named with the translation id. Sould be prefixed by two letters for the language, a - and then the author.  
