@@ -29,13 +29,10 @@ Required for a PR:
 - `en-mm/`: folder named with the translation id. Sould be prefixed by two letters for the language, a - and then the author.  
 - `game.json`: contains the translation for game related translation (scenes title `arc.nsa` -> `image/word`, credits).  
 - `lang.json`: translation for the web UI. Can also specify the assets to overwrite (more about that at the end of the page).  
-- `fullscript_en-mm.txt`: the source of the translation.
+- `sources/fullscript_en-mm.txt`: the source of the translation.
 
 Optional:  
-- `images/`: two times upscaled images (existing assets have been upscaled using [waifu2x](https://github.com/requinDr/tsukiweb-public/wiki/Recreating-the-resources#folders-staticlanguageimages-images_thumb)).  
-
-Not wanted for a PR:  
-- `scenes`: all translated scenes. They are easily obtained by automatically splitting the full script (make sure it's in UTF-8!) using [tools/script-convert](https://github.com/requinDr/tsukiweb-public/tree/main/tools/script-convert).
+- `sources/tachi`: translated images 
 
 ### Make the translation visible by the app
 Edit `public/static/languages.json` and add something like this:
