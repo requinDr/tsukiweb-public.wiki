@@ -58,7 +58,7 @@ Note: to test a local language you might need to remove the proxy in `vite.confi
     ├── en-mm/
     │   ├── sources/
     │   │   ├── tachi
-    │   │   │   └── osiete.jpg (optionnal)
+    │   │   │   └── osiete.jpg (optional)
     │   │   └── fullscript_en-mm.txt
     │   ├── game.json
     │   └── lang.json
