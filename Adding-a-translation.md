@@ -59,10 +59,10 @@ Note: to test a local language you might need to remove the proxy in `vite.confi
 ### What files should be included in your PR
 ```
     ├── en-mm/
-    │   ├── game.json
-    │   ├── lang.json
     │   └── sources/
     │       └── fullscript_en-mm.txt
+    │   ├── game.json
+    │   ├── lang.json
     └── languages.json
 ```
 You can see that instead of the generated scenes used by the game, we are asking for their source as `fullscript_folder-name.txt`.
