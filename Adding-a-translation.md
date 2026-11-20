@@ -43,7 +43,6 @@ Edit `public/static/languages.json` and add something like this:
   "it-riffour": {
     "locale": "it-IT",
     "display-name": "Italiano",
-    "authors": "Riffour",
     "dir": "it-riffour",
     "last-update": "2024-03-23",
     "fallback": "en-mm"
@@ -51,7 +50,6 @@ Edit `public/static/languages.json` and add something like this:
 ```
 - `locale`: the locale of the translation. [List of locales](https://help.sap.com/docs/SAP_BUSINESSOBJECTS_BUSINESS_INTELLIGENCE_PLATFORM/09382741061c40a989fae01e61d54202/46758c5e6e041014910aba7db0e91070.html)  
 - `display-name`: the language name, in its native language.  
-- `authors`: specify the name of the amazing group or person that made the translation. Should be kept short.  
 - `dir`: the name of your translation directory (in latin, non accentuated characters).  
 - `last-update`: change it to refresh the browser cache if needed.  
 - `fallback`: Optional, for latin translation you probably wan't to fallback to a language like english when something is missing, rather than Japanese.
@@ -60,10 +58,11 @@ Note: to test a local language you might need to remove the proxy in `vite.confi
 
 ### What files should be included in your PR
 ```
-    └── en-mm/
-        ├── game.json
-        ├── lang.json
-        └── fullscript_en-mm.txt
+    ├── en-mm/
+    │   ├── game.json
+    │   ├── lang.json
+    │   └── sources/
+    │       └── fullscript_en-mm.txt
     └── languages.json
 ```
 You can see that instead of the generated scenes used by the game, we are asking for their source as `fullscript_folder-name.txt`.
