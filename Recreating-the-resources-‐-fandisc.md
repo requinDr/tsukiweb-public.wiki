@@ -1,15 +1,13 @@
 This page is for the fandisc.
 
-## Prerequisites
-- Complete [Recreating-the-resources](https://github.com/requinDr/tsukiweb-public/wiki/Recreating-the-resources)
-- Get the original game
-  - All languages except Japanese are included in this repository.
+**Complete [Recreating-the-resources](https://github.com/requinDr/tsukiweb-public/wiki/Recreating-the-resources) before**
 
 
 ## Assets maker
-1) Place `data.xp3` from the original game in `/tools`
-2) Run `node pd-make-assets.ts` in `/tools`
-3) Run the displayed steps in order
+1) Get the original fandisc  
+    - All languages except Japanese are included in this repository. If you plan on playing in Japanese, make sure you have a Japanese copy
+3) Run `node pd-make-assets.ts "path/to/fandisc-game-folder" --all` in `/tools`.  
+    - Expect around 2min total to run everything, depending on your PC.
 
 ## Expected result
 Global structure:
