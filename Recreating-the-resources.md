@@ -1,28 +1,16 @@
 As we like the project and don't want it to end sooner than needed, we aren't sharing the original resources.
 Some people might be interested in reproducing every file or knowing what settings were used, so this document that process.
 
-
-## Prerequisites
-- Download and install [Node.js 22.18+](https://nodejs.org/en/download)
-  - Then execute `npm install` at the project root
-- Download and extract [waifu2x 1.2.0.4](https://github.com/lltcggie/waifu2x-caffe/releases/tag/1.2.0.4)
-  - For AMD GPU see [this issue](https://github.com/requinDr/tsukiweb-public/issues/116#issuecomment-4563704577)
-- Download and install [FFmpeg 7.0.2+](https://www.ffmpeg.org/download.html)
-- Get the original game
-  - All languages except Japanese are included in this repository. If you plan on playing in Japanese, make sure you have a Japanese copy
-
-
 ## Assets maker
-Expect around 15min total to run everything, depending on your PC.
-1) Place `arc.sar` from the original game in `/tools`
-   - If you have a Japanese copy, also place `nscript.dat`
-2) Open `tools/my-config.ts` and edit the path to your `WAIFU2X` executable
-3) Run `node make-assets.ts` in `/tools`
-4) Place your CD files 1 to 10 inside the newly created folders `CD_original`, `CD_everafter`, `CD_tsukibako` in `/tools`
+Expect around 10min total to run everything, depending on your PC.
+1) Get the original game  
+  All languages except Japanese are included in this repository. If you plan on playing in Japanese, make sure you have a Japanese copy
+2) Place your CD files 1 to 10 inside the folders `CD_original`, `CD_everafter`, `CD_tsukibako` in `/tools`
    - The file names and formats don't matter as long as each file contains its number in its name
-   - You don't need to fill all three folders if you only want one version
+   - You are not required to fill all three folders if you only want one version
    - We recommend getting the tracks from your audio CDs in `.flac` for better quality. You can [listen to the expected result](https://downloads.khinsider.com/game-soundtracks/album/ever-after-music-from-tsukime-reproduction)
-4) Run the displayed steps in order
+3) Run `node make-assets.ts "path/to/original-game-folder" --all` in `/tools`.  
+  It can ask you to automatically download ffmpg and waifu2x if it doesn't find them in your path.
 
 
 ## Expected result
