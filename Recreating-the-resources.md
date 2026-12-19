@@ -2,8 +2,7 @@ As we like the project and don't want it to end sooner than needed, we aren't sh
 Some people might be interested in reproducing every file or knowing what settings were used, so this document that process.
 
 ## Assets maker
-1) Get the original game  
-    - All languages except Japanese are included in this repository. If you plan on playing in Japanese, make sure you have a Japanese copy
+1) Get the original game
 2) Place your CD files 1 to 10 inside the folders `CD_original`, `CD_everafter`, `CD_tsukibako` in `/tools`
    - The file names and formats don't matter as long as each file contains its number in its name
    - You are not required to fill all three folders if you only want one version
